@@ -1,9 +1,9 @@
 {
  "version": 1,
- "updated": "2026-11-28T15:30:30Z",
+ "updated": "2026-11-29T07:25:14Z",
  "failed_sources": [],
  "counts": {
-  "hirise": 34,
+  "hirise": 35,
   "esa": 20,
   "esahubble": 20,
   "webb": 16,
@@ -12,6 +12,24 @@
   "esawebb": 12
  },
  "items": [
+  {
+   "id": "hirise:2026-11-29",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "Little Crater, Full of Ice",
+   "description": "Ice fill within this impact crater in the North Polar layered deposits may be a site where accumulation could be observed, helping to settle a long-term problem in Mars polar science: are these deposits currently gaining or losing mass? This crater is approximately 136 meters (446 feet) across.",
+   "date": "2026-11-29T19:00:00Z",
+   "taken": "2021-09-18",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_071001_2620",
+   "image": "https://static.uahirise.org/hipod/ESP_071001_2620.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_071001_2620.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The HiRISE camera on a spacecraft circling Mars spotted a little crater near the planet's north pole filled with ice. It's wider than a football field is long."
+  },
   {
    "id": "hirise:2026-11-28",
    "source": "hirise",
