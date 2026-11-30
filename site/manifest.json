@@ -1,9 +1,9 @@
 {
  "version": 1,
- "updated": "2026-11-29T07:25:14Z",
+ "updated": "2026-11-30T08:19:46Z",
  "failed_sources": [],
  "counts": {
-  "hirise": 35,
+  "hirise": 36,
   "esa": 20,
   "esahubble": 20,
   "webb": 16,
@@ -12,6 +12,24 @@
   "esawebb": 12
  },
  "items": [
+  {
+   "id": "hirise:2026-11-30",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "A Decade of Activity in Palikir Crater",
+   "description": "This image shows narrow, elongated, dark surface features called recurring slope lineae (RSL) in Palikir Crater on Mars. RSL in the southern mid-latitudes generally form during the warm season, incrementally grow downslope, and fade over time. These flows are now thought to be predominantly dry, although they were initially proposed as possible evidence of liquid water flowing on present-day…",
+   "date": "2026-11-30T19:00:00Z",
+   "taken": "2026-09-06",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_094280_1380",
+   "image": "https://static.uahirise.org/hipod/ESP_094280_1380.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_094280_1380.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The HiRISE camera on a spacecraft circling Mars spotted dark streaks on a crater wall. They grow downhill each warm season and then fade, and scientists once wondered if they were flowing water."
+  },
   {
    "id": "hirise:2026-11-29",
    "source": "hirise",
