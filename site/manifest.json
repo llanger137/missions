@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-11-30T08:19:46Z",
+ "updated": "2026-12-01T16:03:23Z",
  "failed_sources": [],
  "counts": {
-  "hirise": 36,
-  "esa": 20,
+  "hirise": 37,
+  "esa": 22,
   "esahubble": 20,
   "webb": 16,
   "photojournal": 32,
@@ -12,6 +12,38 @@
   "esawebb": 12
  },
  "items": [
+  {
+   "id": "hirise:2026-12-01",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "Steep Slopes inside an Impact Crater",
+   "description": "This HiRISE image shows a portion of the interior of a nearly 50-kilometer diameter crater (just over two times as wide as Olympus Mons, the largest volcano in the Solar System, is tall). The ridges within this crater have been eroded slowly over time due to a variety of factors, giving the regions between the ridges a softer, dustier appearance. Many smaller impact craters dot the interior of…",
+   "date": "2026-12-01T19:00:00Z",
+   "taken": "2026-05-31",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_093018_1900",
+   "image": "https://static.uahirise.org/hipod/ESP_093018_1900.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_093018_1900.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The Mars Reconnaissance Orbiter, circling Mars, shows steep rocky ridges inside a crater about 50 kilometers wide. Over a very long time they have slowly worn down, leaving soft, dusty slopes between them."
+  },
+  {
+   "id": "esa:402905",
+   "source": "esa",
+   "mission": "Hera",
+   "kind": "processed",
+   "title": "Hera High Gain Antenna",
+   "description": "Hera's 1.13-m diameter X-band High Gain Antenna antenna is its main means of receiving commands and sending back data with the necessary volume. The antenna boosts Hera signals more than 4000-fold to reach Earth, focused down to only half a degree. Coupled with an innovative deepspace transponder, the HGA will also perform science in its own right. Doppler shifting in its signals due to gravity…",
+   "date": "2026-12-01T12:00:00Z",
+   "credit": "ESA",
+   "page": "https://www.esa.int/media/hera-high-gain-antenna",
+   "image": "https://media.esa.int/global/public/common/misc/2026/12/402905/image-thumb__402905__fit_large/hga@2x.71c3f856.webp",
+   "thumb": "https://media.esa.int/global/public/common/misc/2026/12/402905/image-thumb__402905__fit_large/hga.71c3f856.webp",
+   "caption": "This drawing shows Hera, a spacecraft visiting an asteroid and its moon. Its round dish, about as wide as a kid is tall, makes its messages over 4000 times stronger to reach Earth."
+  },
   {
    "id": "hirise:2026-11-30",
    "source": "hirise",
@@ -379,6 +411,20 @@
    "image": "https://media.esa.int/global/public/common/image/2026/11/402652/image-thumb__402652__fit_large/s331-3d-4b-hires@2x.e0d90661.webp",
    "thumb": "https://media.esa.int/global/public/common/image/2026/11/402652/image-thumb__402652__fit_large/s331-3d-4b-hires.e0d90661.webp",
    "caption": "Mars Express, a spacecraft circling Mars, shows the slopes of a volcano called Tharsis Tholus. It is one of the smaller Mars volcanoes, yet it is about as tall as Earth's highest mountains."
+  },
+  {
+   "id": "esa:402579",
+   "source": "esa",
+   "mission": "Hera",
+   "kind": "processed",
+   "title": "Didymos asteroids compared to Barcelona's Sagrada Família",
+   "description": "The 730-m-diameter Didymos asteroid, left, and 151-m-diameter Dimorphos asteroid, right, compared to Barcelona's Sagrada Família Basilica.",
+   "date": "2026-11-17T12:00:00Z",
+   "credit": "ESA",
+   "page": "https://www.esa.int/media/didymos-asteroids-compared-to-barcelona-s-sagrada-familia",
+   "image": "https://media.esa.int/global/public/common/misc/2026/11/402579/image-thumb__402579__fit_large/sagrada-familia-v2@2x.9f8a22da.webp",
+   "thumb": "https://media.esa.int/global/public/common/misc/2026/11/402579/image-thumb__402579__fit_large/sagrada-familia-v2.9f8a22da.webp",
+   "caption": "This make-believe picture for ESA's Hera spacecraft, which is visiting asteroid Didymos and its little moon Dimorphos, puts them over a big church in Spain. Didymos is about seven soccer fields wide!"
   },
   {
    "id": "photojournal:1512053",
