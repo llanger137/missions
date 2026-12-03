@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-02T15:08:17Z",
+ "updated": "2026-12-03T17:18:48Z",
  "failed_sources": [],
  "counts": {
-  "hirise": 38,
-  "esa": 33,
+  "hirise": 39,
+  "esa": 34,
   "esahubble": 20,
   "webb": 16,
   "photojournal": 32,
@@ -12,6 +12,38 @@
   "esawebb": 12
  },
  "items": [
+  {
+   "id": "hirise:2026-12-03",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "Layered Deposits and Active Dunes in Candor Mensa",
+   "description": "This HiRISE image shows part of Candor Mensa, a plateau situated within the extensive Valles Marineris canyon system, which contains abundant layered deposits . These layered deposits are interpreted as sedimentary rocks, formed when wind-blown sediments were cemented by sulfate minerals precipitated as water evaporated. Across extensive areas of Candor Mensa, these layered deposits are overlain…",
+   "date": "2026-12-03T19:00:00Z",
+   "taken": "2026-07-13",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_093578_1745",
+   "image": "https://static.uahirise.org/hipod/ESP_093578_1745.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_093578_1745.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The HiRISE camera, circling Mars, shows layers of rock that formed when water dried up long ago, with sand dunes on top that the wind still pushes around today."
+  },
+  {
+   "id": "esa:402940",
+   "source": "esa",
+   "mission": "Hera",
+   "kind": "processed",
+   "title": "Didymos and Dimorphos asteroids with shadow",
+   "description": "The outsize asteroid crater due to a spacecraft impact is picked out in shadow in this image from the European Space Agency’s Hera mission. The entire side of the smaller asteroid, Dimorphos, facing the larger asteroid Didymos, was turned into a flattened crater by NASA’s DART spacecraft colliding with it in 2022. The distance between Hera and the asteroids is 29 km and the spatial resolution…",
+   "date": "2026-12-03T12:00:00Z",
+   "credit": "ESA",
+   "page": "https://www.esa.int/media/didymos-and-dimorphos-asteroids-with-shadow",
+   "image": "https://media.esa.int/global/public/common/misc/2026/12/402940/image-thumb__402940__fit_large/shadow-dimorphos@2x.a072388f.webp",
+   "thumb": "https://media.esa.int/global/public/common/misc/2026/12/402940/image-thumb__402940__fit_large/shadow-dimorphos.a072388f.webp",
+   "caption": "The Hera spacecraft, visiting asteroid Didymos and its little moon Dimorphos, shows them up close. A NASA spacecraft crashed into Dimorphos on purpose and flattened its whole side into a giant crater."
+  },
   {
    "id": "hirise:2026-12-02",
    "source": "hirise",
