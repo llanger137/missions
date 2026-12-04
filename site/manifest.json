@@ -1,17 +1,35 @@
 {
  "version": 1,
- "updated": "2026-12-03T17:18:48Z",
+ "updated": "2026-12-04T09:40:37Z",
  "failed_sources": [],
  "counts": {
-  "hirise": 39,
+  "hirise": 40,
   "esa": 34,
+  "esawebb": 12,
   "esahubble": 20,
   "webb": 16,
   "photojournal": 32,
-  "hubble": 18,
-  "esawebb": 12
+  "hubble": 18
  },
  "items": [
+  {
+   "id": "hirise:2026-12-04",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "A Chaos Region in Ariadnes Colles",
+   "description": "Our science rationale for this observation reads: “A HiRISE observation of the chaos region is needed to further investigate the origin of this region. Was this region once an ancient inland ocean?” Ariadnes Colles covers an area of 180 x 160 sq km, roughly half the size of Estonia.",
+   "date": "2026-12-04T19:00:00Z",
+   "taken": "2023-02-07",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_077509_1445",
+   "image": "https://static.uahirise.org/hipod/ESP_077509_1445.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_077509_1445.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The HiRISE camera on the Mars Reconnaissance Orbiter, circling Mars, shows a jumble of rocky hills called a chaos region. Scientists wonder if this spot was once covered by an ancient sea."
+  },
   {
    "id": "hirise:2026-12-03",
    "source": "hirise",
@@ -43,6 +61,20 @@
    "image": "https://media.esa.int/global/public/common/misc/2026/12/402940/image-thumb__402940__fit_large/shadow-dimorphos@2x.a072388f.webp",
    "thumb": "https://media.esa.int/global/public/common/misc/2026/12/402940/image-thumb__402940__fit_large/shadow-dimorphos.a072388f.webp",
    "caption": "The Hera spacecraft, visiting asteroid Didymos and its little moon Dimorphos, shows them up close. A NASA spacecraft crashed into Dimorphos on purpose and flattened its whole side into a giant crater."
+  },
+  {
+   "id": "esawebb:potm2611a",
+   "source": "esawebb",
+   "mission": "Webb",
+   "kind": "processed",
+   "title": "Heavyweight stars at the heart of the Carina Nebula",
+   "description": "",
+   "date": "2026-12-03T09:00:00Z",
+   "credit": "ESA/Webb",
+   "page": "https://esawebb.org/images/potm2611a/",
+   "image": "https://cdn.esawebb.org/archives/images/wallpaper4/potm2611a.jpg",
+   "thumb": "https://cdn.esawebb.org/archives/images/thumb700x/potm2611a.jpg",
+   "caption": "The James Webb Space Telescope, far beyond the Moon, shows glowing clouds of dust and gas in the Carina Nebula, where giant stars many times heavier than our Sun are being born."
   },
   {
    "id": "hirise:2026-12-02",
@@ -2577,20 +2609,6 @@
    "image": "https://cdn.esahubble.org/archives/images/wallpaper4/potw2549a.jpg",
    "thumb": "https://cdn.esahubble.org/archives/images/thumb700x/potw2549a.jpg",
    "caption": "The Hubble Space Telescope, which circles Earth just above the air, shows a small galaxy made of countless stars. The pink patches are clouds of gas lit up by huge, super-bright stars."
-  },
-  {
-   "id": "esawebb:potm2511a",
-   "source": "esawebb",
-   "mission": "Webb",
-   "kind": "processed",
-   "title": "A dance of dwarf galaxies",
-   "description": "",
-   "date": "2025-12-02T09:00:00Z",
-   "credit": "ESA/Webb",
-   "page": "https://esawebb.org/images/potm2511a/",
-   "image": "https://cdn.esawebb.org/archives/images/wallpaper4/potm2511a.jpg",
-   "thumb": "https://cdn.esawebb.org/archives/images/thumb700x/potm2511a.jpg",
-   "caption": "The James Webb Space Telescope, which sits beyond the Moon, shows two small galaxies twirling close together like dance partners. A glowing red trail of dust and gas stretches between them."
   },
   {
    "id": "esahubble:potw2548a",
