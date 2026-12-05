@@ -1,9 +1,9 @@
 {
  "version": 1,
- "updated": "2026-12-05T11:55:53Z",
+ "updated": "2026-12-05T20:28:39Z",
  "failed_sources": [],
  "counts": {
-  "hirise": 40,
+  "hirise": 41,
   "esa": 35,
   "esawebb": 12,
   "esahubble": 20,
@@ -12,6 +12,24 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "hirise:2026-12-05",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "Got Rhythmite?",
+   "description": "To do science with rhythmite, one must map rhythmite! A rhythmite consists of layers of sediment or sedimentary rock which are laid down with an obvious periodicity and regularity. With this observation, we want to confirm and extend lovely rhythmite detection in Galdakao Crater, named after the town of Galdakao in the Basque country of Spain.",
+   "date": "2026-12-05T19:00:00Z",
+   "taken": "2021-12-18",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_072168_1665",
+   "image": "https://static.uahirise.org/hipod/ESP_072168_1665.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_072168_1665.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The Mars Reconnaissance Orbiter, circling Mars, shows rock inside Galdakao Crater built up in neat, even layers, like pages in a book, piled up again and again in a regular rhythm."
+  },
   {
    "id": "hirise:2026-12-04",
    "source": "hirise",
