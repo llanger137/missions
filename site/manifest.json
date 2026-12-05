@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-04T09:40:37Z",
+ "updated": "2026-12-05T11:55:53Z",
  "failed_sources": [],
  "counts": {
   "hirise": 40,
-  "esa": 34,
+  "esa": 35,
   "esawebb": 12,
   "esahubble": 20,
   "webb": 16,
@@ -737,6 +737,20 @@
    "image": "https://media.esa.int/global/public/common/misc/2026/11/402558/image-thumb__402558__fit_large/tiri-image-20261106t033927-edit-crop@2x.3a99b38f.webp",
    "thumb": "https://media.esa.int/global/public/common/misc/2026/11/402558/image-thumb__402558__fit_large/tiri-image-20261106t033927-edit-crop.3a99b38f.webp",
    "caption": "The Hera spacecraft used a camera that sees heat to snap the asteroid Didymos and its tiny moon Dimorphos from about 30 kilometers away. The orange parts are the warmest spots."
+  },
+  {
+   "id": "esa:402574",
+   "source": "esa",
+   "mission": "Hera",
+   "kind": "processed",
+   "title": "Dimorphos asteroid seen to scale with Rome's Colosseum",
+   "description": "The 151-m diameter Dimorphos asteroid compared to Rome's Colosseum. In 2022 NASA's DART spacecraft collided with the Dimorphos moonlet, in orbit around the larger 730-m diameter Didymos asteroid, in a bid to change its orbit. ESA's Hera spacecraft has arrived at the Didymos system to perform a close-up survey of the deflected asteroid.",
+   "date": "2026-11-16T12:00:00Z",
+   "credit": "ESA",
+   "page": "https://www.esa.int/media/dimorphos-asteroid-seen-to-scale-with-rome-s-colosseum",
+   "image": "https://media.esa.int/global/public/common/misc/2026/11/402574/image-thumb__402574__fit_large/coliseum-v2-1@2x.c528f303.webp",
+   "thumb": "https://media.esa.int/global/public/common/misc/2026/11/402574/image-thumb__402574__fit_large/coliseum-v2-1.c528f303.webp",
+   "caption": "This pretend picture shows the asteroid Dimorphos, wider than a soccer field, over Rome's Colosseum. ESA's Hera spacecraft is visiting it, after a NASA spacecraft crashed into it in 2022 to nudge its path."
   },
   {
    "id": "hirise:2026-11-15",
