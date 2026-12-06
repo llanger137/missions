@@ -1,9 +1,9 @@
 {
  "version": 1,
- "updated": "2026-12-05T20:28:39Z",
+ "updated": "2026-12-06T11:52:56Z",
  "failed_sources": [],
  "counts": {
-  "hirise": 41,
+  "hirise": 42,
   "esa": 35,
   "esawebb": 12,
   "esahubble": 20,
@@ -12,6 +12,24 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "hirise:2026-12-06",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "(Crater) Ring of Power",
+   "description": "Our science goal with this observation is part of an effort to document the modification style of small impact craters at high latitudes. With a stereo pair and an eventual digital terrain model, we can better map out and study this ringed structure.",
+   "date": "2026-12-06T19:00:00Z",
+   "taken": "2021-12-16",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_072139_2485",
+   "image": "https://static.uahirise.org/hipod/ESP_072139_2485.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_072139_2485.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The HiRISE camera on a spacecraft circling Mars spotted this small crater near the far north or south of Mars, where its rings look like ripples in a pond. HiRISE can spot things as small as a kitchen table!"
+  },
   {
    "id": "hirise:2026-12-05",
    "source": "hirise",
