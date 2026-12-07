@@ -1,9 +1,9 @@
 {
  "version": 1,
- "updated": "2026-12-06T11:52:56Z",
+ "updated": "2026-12-07T13:21:31Z",
  "failed_sources": [],
  "counts": {
-  "hirise": 42,
+  "hirise": 43,
   "esa": 35,
   "esawebb": 12,
   "esahubble": 20,
@@ -12,6 +12,24 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "hirise:2026-12-07",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "A Crater, Its Kids and Their Siblings",
+   "description": "This image shows one relatively large (about 35-meter diameter) impact crater on the North Polar ice cap, surrounded by dozens of smaller craters. The smaller craters may be either secondary craters (children) or the result of bolide fragmentation in the atmosphere (siblings), or a mix of both.",
+   "date": "2026-12-07T19:00:00Z",
+   "taken": "2019-12-25",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_062873_2605",
+   "image": "https://static.uahirise.org/hipod/ESP_062873_2605.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_062873_2605.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The Mars Reconnaissance Orbiter, circling Mars, spotted a new crater on Mars's icy north pole, about as wide as a swimming pool is long, surrounded by dozens of baby craters."
+  },
   {
    "id": "hirise:2026-12-06",
    "source": "hirise",
