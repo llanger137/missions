@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-08T18:22:39Z",
+ "updated": "2026-12-09T20:56:00Z",
  "failed_sources": [],
  "counts": {
+  "photojournal": 45,
   "hirise": 44,
-  "photojournal": 42,
   "roman": 9,
   "esa": 35,
   "esawebb": 12,
@@ -13,6 +13,54 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "photojournal:1535545",
+   "source": "photojournal",
+   "mission": "Europa Clipper",
+   "kind": "processed",
+   "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
+   "description": "NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for …",
+   "date": "2026-12-09T17:30:08Z",
+   "credit": "R.DeColibus/B.Buratti, NASA/JPL-Caltech/Palomar Observatory",
+   "page": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26825/PIA26825.png?w=1920&h=1080&fit=clip",
+   "thumb": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26825/PIA26825.png?w=384&h=384&fit=clip",
+   "width": 0,
+   "height": 0,
+   "caption": "A big telescope here on Earth spotted NASA's Europa Clipper zooming away after it swung past our planet. Earth's gravity gave it a speed boost, like a slingshot, on its trip to Jupiter."
+  },
+  {
+   "id": "photojournal:1535526",
+   "source": "photojournal",
+   "mission": "Europa Clipper",
+   "kind": "processed",
+   "title": "NASA’s Europa Clipper Captures Crescent Earth",
+   "description": "NASA’s Europa Clipper captured an image of crescent Earth during its flyby of our home planet on Dec. 3, 2026, using one of its two stellar reference units, also called a star tracker. The spacecraft used Earth’s gravity to alter its trajectory and increase velocity on the way to the Jupiter system, where it …",
+   "date": "2026-12-09T17:29:13Z",
+   "credit": "NASA/JPL-Caltech",
+   "page": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26822/PIA26822.jpg?w=1920&h=1080&fit=clip",
+   "thumb": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26822/PIA26822.jpg?w=384&h=384&fit=clip",
+   "width": 0,
+   "height": 0,
+   "caption": "NASA's Europa Clipper, on its way to Jupiter, zoomed past home and snapped Earth as a thin glowing sliver. It used Earth's pull like a slingshot to speed up its trip."
+  },
+  {
+   "id": "photojournal:1535515",
+   "source": "photojournal",
+   "mission": "Europa Clipper",
+   "kind": "processed",
+   "title": "NASA’s Europa Clipper Captures Earth in Infrared During Flyby",
+   "description": "NASA’s Europa Clipper captured this infrared image of Earth with its Europa Thermal Imaging System (E-THEMIS) on Dec. 3, 2026, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on the way to the Jupiter system. This picture is composed of dozens of individual frames recorded by E-THEMIS …",
+   "date": "2026-12-09T17:28:00Z",
+   "credit": "NASA/JPL-Caltech/ASU",
+   "page": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26821/PIA26821.png?w=1920&h=1080&fit=clip",
+   "thumb": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26821/PIA26821.png?w=384&h=384&fit=clip",
+   "width": 0,
+   "height": 0,
+   "caption": "Europa Clipper, a NASA spacecraft heading to Jupiter's icy moon Europa, snapped Earth in heat-sensing light we can't see. It swung past Earth to borrow a speed boost from our planet's pull."
+  },
   {
    "id": "hirise:2026-12-08",
    "source": "hirise",
