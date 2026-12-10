@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-09T20:56:00Z",
+ "updated": "2026-12-10T09:34:58Z",
  "failed_sources": [],
  "counts": {
+  "hirise": 46,
   "photojournal": 45,
-  "hirise": 44,
   "roman": 9,
   "esa": 35,
   "esawebb": 12,
@@ -13,6 +13,42 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "hirise:2026-12-10",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "Remembrance of Impacts Past",
+   "description": "Utopia Planitia is a region well-known for its periglacial features such as polygonal-patterned ground. In order to study the mode of formation of these polygons, and the subsequent relationship with the subsurface geology, this crater presents an intriguing lobate infilling and is a particularly interesting target.",
+   "date": "2026-12-10T19:00:00Z",
+   "taken": "2021-12-07",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_072025_2290",
+   "image": "https://static.uahirise.org/hipod/ESP_072025_2290.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_072025_2290.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The Mars Reconnaissance Orbiter, circling Mars, spots an old crater filled with wavy, lumpy layers. It sits on an icy plain where cold cracks the ground into shapes like floor tiles."
+  },
+  {
+   "id": "hirise:2026-12-09",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "This Little Field of Dunes",
+   "description": "Our goal with this observation is to capture as much of the dune field in Dein Crater as possible in order to investigate seasonal dune changes. This small area has no previous HiRISE coverage. Dein Crater is named after the town of Dein in New Guinea and is about 25 kilometers in diameter and is located to the south of Bamberg Crater.",
+   "date": "2026-12-09T19:00:00Z",
+   "taken": "2021-12-06",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_072016_2185",
+   "image": "https://static.uahirise.org/hipod/ESP_072016_2185.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_072016_2185.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The Mars Reconnaissance Orbiter, circling Mars, spotted dark sand dunes shaped like little whirls inside a crater about 25 kilometers wide. Its camera is so sharp it can see things as small as a kitchen table."
+  },
   {
    "id": "photojournal:1535545",
    "source": "photojournal",
