@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-11T05:52:05Z",
+ "updated": "2026-12-11T23:28:06Z",
  "failed_sources": [],
  "counts": {
+  "esa": 42,
   "hirise": 46,
-  "esa": 40,
   "photojournal": 45,
   "roman": 9,
   "esawebb": 12,
@@ -13,6 +13,34 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "esa:403070",
+   "source": "esa",
+   "mission": "Hera",
+   "kind": "processed",
+   "title": "Dimorphos moved in front of Didymos",
+   "description": "The smaller Dimorphos body moved in front of its parent Didymos asteroid as it orbits around, seen by Hera's monochrome Asteroid Framing Camera from 27 km away on 7 December 2026.",
+   "date": "2026-12-11T12:00:00Z",
+   "credit": "ESA",
+   "page": "https://www.esa.int/media/dimorphos-moved-in-front-of-didymos",
+   "image": "https://media.esa.int/global/public/common/misc/2026/12/403070/image-thumb__403070__fit_large/a@2x.d8e4cc44.webp",
+   "thumb": "https://media.esa.int/global/public/common/misc/2026/12/403070/image-thumb__403070__fit_large/a.d8e4cc44.webp",
+   "caption": "The Hera spacecraft, visiting a pair of asteroids, caught the little moon Dimorphos passing in front of its bigger partner Didymos. Hera was only about 27 kilometers away, about a half-hour car ride!"
+  },
+  {
+   "id": "esa:403063",
+   "source": "esa",
+   "mission": "Hera",
+   "kind": "processed",
+   "title": "Dimorphos moonlet in front of Didymos asteroid",
+   "description": "The Dimorphos moonlet in front of the larger Didymos asteroid, acquired by Hera's monochrome Asteroid Framing Camera from a distance of 27 km away on 7 December 2026.",
+   "date": "2026-12-11T12:00:00Z",
+   "credit": "ESA",
+   "page": "https://www.esa.int/media/dimorphos-moonlet-in-front-of-didymos-asteroid",
+   "image": "https://media.esa.int/global/public/common/misc/2026/12/403063/image-thumb__403063__fit_large/b@2x.0d9a0a8d.webp",
+   "thumb": "https://media.esa.int/global/public/common/misc/2026/12/403063/image-thumb__403063__fit_large/b.0d9a0a8d.webp",
+   "caption": "Hera, an ESA spacecraft visiting a pair of asteroids, snapped the little moon Dimorphos floating in front of its bigger asteroid, Didymos. Hera was only about 27 kilometers away, closer than many car trips!"
+  },
   {
    "id": "hirise:2026-12-10",
    "source": "hirise",
