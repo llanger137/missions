@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-11T23:28:06Z",
+ "updated": "2026-12-12T14:47:32Z",
  "failed_sources": [],
  "counts": {
+  "hirise": 47,
   "esa": 42,
-  "hirise": 46,
   "photojournal": 45,
   "roman": 9,
   "esawebb": 12,
@@ -13,6 +13,24 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "hirise:2026-12-12",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "Complex Beauty",
+   "description": "Is this some kind of inverted fluvial system? Despite some concerns about how dust storm activity might affect this observation, this is still a worthwhile target. We see a beautiful complex of sinuous and intersecting ridges, likely composed of material that was more resistant to erosion than the surrounding terrain. High resolution can help us to decipher the sedimentary and fluvial features.",
+   "date": "2026-12-12T19:00:00Z",
+   "taken": "2020-09-04",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_066130_1320",
+   "image": "https://static.uahirise.org/hipod/ESP_066130_1320.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_066130_1320.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The HiRISE camera on a spacecraft circling Mars shows winding ridges, probably tough rock left standing as softer ground wore away. Scientists wonder if rivers once flowed here!"
+  },
   {
    "id": "esa:403070",
    "source": "esa",
