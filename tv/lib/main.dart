@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
+import 'dart:math';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -15,6 +16,9 @@ const manifestUrl = 'https://llanger137.github.io/missions/manifest.json';
 // 24sp body text.
 const accent = Color(0xFF8AB4FF);
 const dim = Color(0xFF9AA0AE);
+const badgeBlue = Color(0xFF2B6BE6);
+// How long each picture stays up before the next one comes on by itself.
+const dwell = Duration(minutes: 3);
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -53,6 +57,12 @@ class Item {
   String get mission => (json['mission'] ?? '') as String;
   String get title => (json['title'] ?? '') as String;
   String get caption => (json['caption'] as String?) ?? title;
+  // Until the pipeline has written one, the source's own description is
+  // the closest thing to an adult caption.
+  String get captionAdult =>
+      (json['caption_adult'] as String?) ??
+      (json['description'] as String?) ??
+      caption;
   DateTime get date => DateTime.parse(json['date'] as String);
 }
 
@@ -62,6 +72,8 @@ const _months = [
 ];
 String _day(DateTime d) => '${d.day} ${_months[d.month - 1]} ${d.year}';
 
+const _captionChoices = ['For kids', 'Detailed, for adults'];
+
 class Viewer extends StatefulWidget {
   const Viewer({super.key});
   @override
@@ -69,33 +81,73 @@ class Viewer extends StatefulWidget {
 }
 
 class _ViewerState extends State<Viewer> {
-  List<Item> _items = [];
-  int _index = 0; // 0 = newest; higher = further back in time
+  final _rng = Random();
+  // Play order: a shuffle of the feed, unseen pictures first. Reaching the
+  // end deals a fresh shuffle.
+  List<Item> _deck = [];
+  int _index = 0;
   String? _status = 'Loading…';
+  Timer? _refresh;
+  Timer? _advance;
+
+  // Pictures this TV has shown before, kept between runs. Anything else is
+  // new, and keeps its badge until the next lap of the deck.
+  Set<String>? _seen;
+  final _fresh = <String>{};
+
+  bool _adult = false;
+  bool _menu = false;
+  int _menuSel = 0;
 
   @override
   void initState() {
     super.initState();
     _load();
+    // The feed rebuilds every 3 h and the app may run for days.
+    _refresh = Timer.periodic(const Duration(hours: 1), (_) => _fetch());
   }
 
-  Future<File> _cacheFile() async =>
-      File('${(await getApplicationSupportDirectory()).path}/manifest.json');
+  @override
+  void dispose() {
+    _refresh?.cancel();
+    _advance?.cancel();
+    super.dispose();
+  }
+
+  Future<File> _file(String name) async =>
+      File('${(await getApplicationSupportDirectory()).path}/$name');
 
   List<Item> _parse(String body) {
     final d = jsonDecode(body) as Map<String, dynamic>;
-    final items = [
-      for (final j in d['items'] as List) Item(j as Map<String, dynamic>),
-    ]..sort((a, b) => b.date.compareTo(a.date));
-    return items;
+    return [for (final j in d['items'] as List) Item(j as Map<String, dynamic>)];
   }
 
   Future<void> _load() async {
+    try {
+      final f = await _file('settings.json');
+      if (await f.exists()) {
+        final j = jsonDecode(await f.readAsString()) as Map<String, dynamic>;
+        _adult = j['adult'] == true;
+      }
+    } catch (_) {}
+    try {
+      final f = await _file('seen.json');
+      if (await f.exists()) {
+        _seen = {
+          for (final id in jsonDecode(await f.readAsString()) as List)
+            id as String,
+        };
+      }
+    } catch (_) {}
     // Show the last copy at once, then swap in the fresh one.
     try {
-      final f = await _cacheFile();
+      final f = await _file('manifest.json');
       if (await f.exists()) _show(_parse(await f.readAsString()));
     } catch (_) {}
+    await _fetch();
+  }
+
+  Future<void> _fetch() async {
     try {
       final r = await http
           .get(Uri.parse(manifestUrl))
@@ -103,23 +155,78 @@ class _ViewerState extends State<Viewer> {
       if (r.statusCode != 200) throw HttpException('HTTP ${r.statusCode}');
       final body = utf8.decode(r.bodyBytes);
       _show(_parse(body));
-      unawaited((await _cacheFile()).writeAsString(body));
+      unawaited((await _file('manifest.json')).writeAsString(body));
     } catch (e) {
-      if (_items.isEmpty) setState(() => _status = 'Couldn\'t reach the feed.');
+      if (_deck.isEmpty && mounted) {
+        setState(() => _status = 'Couldn\'t reach the feed.');
+      }
     }
   }
 
+  List<Item> _shuffled(Iterable<Item> items) {
+    final seen = _seen!;
+    return [
+      ...items.where((i) => !seen.contains(i.id)).toList()..shuffle(_rng),
+      ...items.where((i) => seen.contains(i.id)).toList()..shuffle(_rng),
+    ];
+  }
+
   void _show(List<Item> items) {
-    if (items.isEmpty) return;
-    // Stay on the picture being looked at if it's still there.
-    final current = _items.isEmpty ? null : _items[_index].id;
-    final keep = items.indexWhere((i) => i.id == current);
+    if (items.isEmpty || !mounted) return;
+    // First run: everything already in the feed counts as seen, so only
+    // pictures that arrive later are badged.
+    if (_seen == null) {
+      _seen = {for (final i in items) i.id};
+      _saveSeen(items);
+    }
+    final byId = {for (final i in items) i.id: i};
+    // Keep what's been shown this lap (refreshed from the new copy), stay
+    // on the current picture, and re-deal the rest with new ones next.
+    final played = _deck.isEmpty
+        ? <Item>[]
+        : [
+            for (final i in _deck.take(_index + 1))
+              if (byId[i.id] != null) byId[i.id]!,
+          ];
+    final playedIds = {for (final i in played) i.id};
+    final rest = _shuffled(items.where((i) => !playedIds.contains(i.id)));
     setState(() {
-      _items = items;
-      _index = keep >= 0 ? keep : 0;
+      _deck = [...played, ...rest];
+      _index = played.isEmpty ? 0 : played.length - 1;
       _status = null;
     });
+    _arrive();
+  }
+
+  // Called whenever a picture comes on screen.
+  void _arrive() {
+    // A full dwell for every picture, whether it came on by itself or by
+    // the remote. The settings panel holds the slideshow.
+    _advance?.cancel();
+    _advance = Timer(dwell, () => _menu ? _arrive() : _step(1));
+    final it = _deck[_index];
+    if (!_seen!.contains(it.id)) {
+      _seen!.add(it.id);
+      _fresh.add(it.id);
+      _saveSeen(_deck);
+    }
     _precacheAround();
+  }
+
+  Future<void> _saveSeen(List<Item> current) async {
+    // Forget pictures that have left the feed.
+    final ids = {for (final i in current) i.id};
+    try {
+      await (await _file('seen.json'))
+          .writeAsString(jsonEncode(_seen!.where(ids.contains).toList()));
+    } catch (_) {}
+  }
+
+  Future<void> _saveSettings() async {
+    try {
+      await (await _file('settings.json'))
+          .writeAsString(jsonEncode({'adult': _adult}));
+    } catch (_) {}
   }
 
   ImageProvider _provider(Item it) {
@@ -136,34 +243,76 @@ class _ViewerState extends State<Viewer> {
 
   void _precacheAround() {
     for (final i in [_index + 1, _index + 2, _index - 1]) {
-      if (i >= 0 && i < _items.length) {
-        precacheImage(_provider(_items[i]), context, onError: (_, _) {});
+      if (i >= 0 && i < _deck.length) {
+        precacheImage(_provider(_deck[i]), context, onError: (_, _) {});
       }
     }
   }
 
   void _step(int by) {
-    final next = (_index + by).clamp(0, _items.length - 1);
-    if (next == _index) return;
-    setState(() => _index = next);
-    _precacheAround();
+    if (_deck.isEmpty) return;
+    final next = _index + by;
+    if (next < 0) return;
+    setState(() {
+      if (next < _deck.length) {
+        _index = next;
+      } else {
+        // New lap: a fresh shuffle that doesn't repeat the last picture.
+        final last = _deck[_index];
+        final deck = _shuffled(_deck.where((i) => i.id != last.id));
+        _deck = [...deck, last];
+        _index = 0;
+        _fresh.clear();
+      }
+    });
+    _arrive();
   }
+
+  void _openMenu() => setState(() {
+    _menu = true;
+    _menuSel = _adult ? 1 : 0;
+  });
 
   KeyEventResult _onKey(FocusNode _, KeyEvent e) {
     if (e is KeyUpEvent) return KeyEventResult.ignored;
+    final down = e is KeyDownEvent;
     final k = e.logicalKey;
+    final ok = k == LogicalKeyboardKey.select || k == LogicalKeyboardKey.enter;
+    if (_menu) {
+      if (k == LogicalKeyboardKey.arrowUp || k == LogicalKeyboardKey.arrowDown) {
+        if (down) setState(() => _menuSel = 1 - _menuSel);
+        return KeyEventResult.handled;
+      }
+      if (ok) {
+        if (down) {
+          setState(() {
+            _adult = _menuSel == 1;
+            _menu = false;
+          });
+          _saveSettings();
+        }
+        return KeyEventResult.handled;
+      }
+      if (k == LogicalKeyboardKey.arrowLeft ||
+          k == LogicalKeyboardKey.arrowRight) {
+        return KeyEventResult.handled;
+      }
+      return KeyEventResult.ignored;
+    }
+    if (ok) {
+      if (down && _deck.isNotEmpty) _openMenu();
+      return KeyEventResult.handled;
+    }
     if (k == LogicalKeyboardKey.arrowRight ||
         k == LogicalKeyboardKey.arrowDown ||
-        k == LogicalKeyboardKey.select ||
-        k == LogicalKeyboardKey.enter ||
         k == LogicalKeyboardKey.mediaFastForward) {
-      if (e is KeyDownEvent) _step(1);
+      if (down) _step(1);
       return KeyEventResult.handled;
     }
     if (k == LogicalKeyboardKey.arrowLeft ||
         k == LogicalKeyboardKey.arrowUp ||
         k == LogicalKeyboardKey.mediaRewind) {
-      if (e is KeyDownEvent) _step(-1);
+      if (down) _step(-1);
       return KeyEventResult.handled;
     }
     return KeyEventResult.ignored;
@@ -171,15 +320,28 @@ class _ViewerState extends State<Viewer> {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      body: Focus(
-        autofocus: true,
-        onKeyEvent: _onKey,
-        child: _items.isEmpty
-            ? Center(
-                child: Text(_status ?? '',
-                    style: const TextStyle(fontSize: 24, color: dim)))
-            : _page(_items[_index]),
+    return PopScope(
+      // Back closes the settings panel before it leaves the app.
+      canPop: !_menu,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) setState(() => _menu = false);
+      },
+      child: Scaffold(
+        body: Focus(
+          autofocus: true,
+          onKeyEvent: _onKey,
+          child: _deck.isEmpty
+              ? Center(
+                  child: Text(_status ?? '',
+                      style: const TextStyle(fontSize: 24, color: dim)))
+              : Stack(
+                  fit: StackFit.expand,
+                  children: [
+                    _page(_deck[_index]),
+                    if (_menu) _settings(),
+                  ],
+                ),
+        ),
       ),
     );
   }
@@ -222,14 +384,15 @@ class _ViewerState extends State<Viewer> {
     return Container(
       color: Colors.black,
       padding: const EdgeInsets.fromLTRB(48, 14, 48, 22),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        mainAxisSize: MainAxisSize.min,
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.end,
         children: [
-          Row(
-            children: [
-              Expanded(
-                child: Text(
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text(
                   '${it.mission} · ${_day(it.date)}'.toUpperCase(),
                   style: const TextStyle(
                     fontSize: 15,
@@ -238,21 +401,97 @@ class _ViewerState extends State<Viewer> {
                     color: accent,
                   ),
                 ),
+                const SizedBox(height: 6),
+                Text(
+                  _adult ? it.captionAdult : it.caption,
+                  maxLines: _adult ? 5 : 3,
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle(
+                    fontSize: _adult ? 20 : 24,
+                    height: 1.3,
+                    color: Colors.white,
+                  ),
+                ),
+              ],
+            ),
+          ),
+          if (_fresh.contains(it.id))
+            Container(
+              margin: const EdgeInsets.only(left: 24, bottom: 4),
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 5),
+              decoration: BoxDecoration(
+                color: badgeBlue,
+                borderRadius: BorderRadius.circular(999),
               ),
-              Text(
-                '${_index + 1} / ${_items.length}',
-                style: const TextStyle(fontSize: 15, color: dim),
+              child: const Text(
+                'New',
+                style: TextStyle(
+                  fontSize: 16,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.white,
+                ),
               ),
+            ),
+        ],
+      ),
+    );
+  }
+
+  Widget _settings() {
+    return ColoredBox(
+      color: Colors.black54,
+      child: Center(
+        child: Container(
+          width: 420,
+          padding: const EdgeInsets.fromLTRB(32, 24, 32, 28),
+          decoration: BoxDecoration(
+            color: const Color(0xFF15171C),
+            borderRadius: BorderRadius.circular(16),
+          ),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              const Text(
+                'CAPTIONS',
+                style: TextStyle(
+                  fontSize: 15,
+                  fontWeight: FontWeight.bold,
+                  letterSpacing: 15 * 0.12,
+                  color: accent,
+                ),
+              ),
+              const SizedBox(height: 14),
+              for (var i = 0; i < _captionChoices.length; i++)
+                Container(
+                  margin: const EdgeInsets.only(top: 8),
+                  padding:
+                      const EdgeInsets.symmetric(horizontal: 18, vertical: 12),
+                  decoration: BoxDecoration(
+                    color: i == _menuSel ? accent : Colors.transparent,
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                  child: Row(
+                    children: [
+                      Expanded(
+                        child: Text(
+                          _captionChoices[i],
+                          style: TextStyle(
+                            fontSize: 22,
+                            color: i == _menuSel ? Colors.black : Colors.white,
+                          ),
+                        ),
+                      ),
+                      if ((i == 1) == _adult)
+                        Icon(Icons.check,
+                            size: 22,
+                            color: i == _menuSel ? Colors.black : dim),
+                    ],
+                  ),
+                ),
             ],
           ),
-          const SizedBox(height: 6),
-          Text(
-            it.caption,
-            maxLines: 3,
-            overflow: TextOverflow.ellipsis,
-            style: const TextStyle(fontSize: 24, height: 1.3, color: Colors.white),
-          ),
-        ],
+        ),
       ),
     );
   }

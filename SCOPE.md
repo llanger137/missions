@@ -167,3 +167,20 @@ and ESA's artist renderings are only caught by wording.
   forward, so each run only pays for new images (a few cents a day). Needs
   the `ANTHROPIC_API_KEY` repo secret; without it items go out uncaptioned
   and the TV shows the title instead.
+
+## Viewer round 2 (2026-11-26)
+
+- Keeps the screen on (`FLAG_KEEP_SCREEN_ON`), so the Google TV screensaver
+  never starts while Missions is open.
+- Order is a shuffle, pictures this TV hasn't shown first; the end of the deck
+  deals a new shuffle. The "X / Y" counter is gone. The manifest is re-fetched
+  hourly so new pictures arrive while the app runs.
+- Advances by itself every 3 minutes (`dwell` in `main.dart`); left/right
+  restart the 3 minutes, and the Captions panel holds the picture.
+- "New" pill (bottom right of the caption bar) on pictures this TV hasn't
+  shown before; `seen.json` on the TV tracks them. On first run everything
+  already in the feed counts as seen.
+- OK opens a Captions panel: "For kids" or "Detailed, for adults". The adult
+  text is `caption_adult`, a second Claude caption (2–4 sentences, ≤65
+  words) written by `pipeline/captions.py`; until it exists the TV falls back
+  to the source's description.
