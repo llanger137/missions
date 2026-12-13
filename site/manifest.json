@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-13T16:08:08Z",
+ "updated": "2026-12-13T21:32:26Z",
  "failed_sources": [],
  "counts": {
   "hirise": 48,
@@ -3389,7 +3389,8 @@
    "thumb": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2025/12/STScI-01KC4RSEX3DWKE5PY1YTS5FW3S.jpg?w=384&h=384&fit=clip",
    "width": 0,
    "height": 0,
-   "caption": "The Hubble Space Telescope, circling Earth just above the air, shows a giant ring of dust around the star Fomalhaut. Two glowing dust clouds popped up there, one seen in 2012 and one in 2023."
+   "caption": "The Hubble Space Telescope, circling Earth just above the air, shows a giant ring of dust around the star Fomalhaut. Two glowing dust clouds popped up there, one seen in 2012 and one in 2023.",
+   "caption_adult": "Hubble images the dusty debris ring around Fomalhaut, a young star 25 light-years away, with the star's glare masked out and its position marked by a white star. Two dust clouds, cs1 and cs2, sit near the ring. cs1, once hailed as the planet Fomalhaut b, faded and is now thought to be debris from colliding planetesimals, so cs2 offers a fresh look at such collisions."
   },
   {
    "id": "esahubble:potw2550a",
@@ -3403,7 +3404,8 @@
    "page": "https://esahubble.org/images/potw2550a/",
    "image": "https://cdn.esahubble.org/archives/images/wallpaper4/potw2550a.jpg",
    "thumb": "https://cdn.esahubble.org/archives/images/thumb700x/potw2550a.jpg",
-   "caption": "The Hubble Space Telescope, circling Earth just above the air, shows a galaxy tilted on its side. Some of its gas is making a getaway, like smoke blowing off a campfire."
+   "caption": "The Hubble Space Telescope, circling Earth just above the air, shows a galaxy tilted on its side. Some of its gas is making a getaway, like smoke blowing off a campfire.",
+   "caption_adult": "Hubble views a dusty spiral galaxy almost edge-on, its disc laced with dark dust lanes and pink knots of glowing hydrogen where new stars are forming. As the title suggests, gas is escaping the galaxy, perhaps visible as the faint blue wisps below the disc. Losing gas starves a galaxy of fuel for future star formation."
   },
   {
    "id": "esahubble:potw2549a",
@@ -3417,7 +3419,8 @@
    "page": "https://esahubble.org/images/potw2549a/",
    "image": "https://cdn.esahubble.org/archives/images/wallpaper4/potw2549a.jpg",
    "thumb": "https://cdn.esahubble.org/archives/images/thumb700x/potw2549a.jpg",
-   "caption": "The Hubble Space Telescope, which circles Earth just above the air, shows a small galaxy made of countless stars. The pink patches are clouds of gas lit up by huge, super-bright stars."
+   "caption": "The Hubble Space Telescope, which circles Earth just above the air, shows a small galaxy made of countless stars. The pink patches are clouds of gas lit up by huge, super-bright stars.",
+   "caption_adult": "Hubble resolves a dwarf irregular galaxy into countless individual stars, a diffuse bluish-white swarm set against far more distant background galaxies. Near its centre, pink clouds mark hydrogen gas ionised by the ultraviolet light of hot, massive young stars. Such stars live only a few million years, so these glowing patches pinpoint where star formation is happening now in this small galaxy."
   },
   {
    "id": "esahubble:potw2548a",
@@ -3431,7 +3434,8 @@
    "page": "https://esahubble.org/images/potw2548a/",
    "image": "https://cdn.esahubble.org/archives/images/wallpaper4/potw2548a.jpg",
    "thumb": "https://cdn.esahubble.org/archives/images/thumb700x/potw2548a.jpg",
-   "caption": "The Hubble Space Telescope, which circles Earth just above the air, shows a swirling galaxy full of new stars. Each glowing pink patch is a giant cloud of gas where baby stars are being born."
+   "caption": "The Hubble Space Telescope, which circles Earth just above the air, shows a swirling galaxy full of new stars. Each glowing pink patch is a giant cloud of gas where baby stars are being born.",
+   "caption_adult": "Hubble captures a spiral galaxy alive with star birth. Pink patches are clouds of hydrogen glowing as hot young stars ionise them, while blue-white clusters trace newly formed stars along the arms. Brown dust lanes thread the disc around an older, yellowish core. The spiked stars are foreground Milky Way stars, their spikes produced by Hubble's optics."
   },
   {
    "id": "esahubble:potw2547a",
@@ -3445,7 +3449,8 @@
    "page": "https://esahubble.org/images/potw2547a/",
    "image": "https://cdn.esahubble.org/archives/images/wallpaper4/potw2547a.jpg",
    "thumb": "https://cdn.esahubble.org/archives/images/thumb700x/potw2547a.jpg",
-   "caption": "The Hubble Space Telescope, circling Earth just above the air, shows glowing clouds of dust and gas full of baby stars. Their bright light and wind blow giant bubbles in the clouds."
+   "caption": "The Hubble Space Telescope, circling Earth just above the air, shows glowing clouds of dust and gas full of baby stars. Their bright light and wind blow giant bubbles in the clouds.",
+   "caption_adult": "Hubble surveys a star-forming region where young, hot stars blow bubbles into their birth cloud. Their ultraviolet light ionises surrounding hydrogen, which glows red, while stellar winds and radiation carve cavities and sculpt dark dust lanes along their rims. Such feedback can disperse the gas or compress it into new stars, so scientists study it to understand how stellar nurseries evolve."
   },
   {
    "id": "esahubble:potw2546a",
@@ -3459,7 +3464,8 @@
    "page": "https://esahubble.org/images/potw2546a/",
    "image": "https://cdn.esahubble.org/archives/images/wallpaper4/potw2546a.jpg",
    "thumb": "https://cdn.esahubble.org/archives/images/thumb700x/potw2546a.jpg",
-   "caption": "The Hubble Space Telescope, circling Earth just above the air, shows a giant spinning swirl of stars called the Lost Galaxy. Its glowing pink and blue spots are huge families of stars."
+   "caption": "The Hubble Space Telescope, circling Earth just above the air, shows a giant spinning swirl of stars called the Lost Galaxy. Its glowing pink and blue spots are huge families of stars.",
+   "caption_adult": "Hubble views NGC 4535, the Lost Galaxy, so nicknamed because it appears faint in small telescopes, about 50 million light-years away in the Virgo cluster. Its barred spiral arms are studded with blue clusters of young stars and pink nebulae of hydrogen ionised by newborn stars, threaded by dark dust lanes. Cataloguing these clusters helps astronomers trace how galaxies form stars."
   },
   {
    "id": "esahubble:potw2545a",
@@ -3473,7 +3479,8 @@
    "page": "https://esahubble.org/images/potw2545a/",
    "image": "https://cdn.esahubble.org/archives/images/wallpaper4/potw2545a.jpg",
    "thumb": "https://cdn.esahubble.org/archives/images/thumb700x/potw2545a.jpg",
-   "caption": "The Hubble Space Telescope, circling Earth just above the air, shows a huge galaxy full of stars, glowing pink clouds and dark dust. A neighbour galaxy nearby is tugging on it and messing it up."
+   "caption": "The Hubble Space Telescope, circling Earth just above the air, shows a huge galaxy full of stars, glowing pink clouds and dark dust. A neighbour galaxy nearby is tugging on it and messing it up.",
+   "caption_adult": "Hubble views a tilted spiral galaxy whose disc looks lopsided and ragged, likely reshaped by the gravitational pull of a nearby companion galaxy. Pink clumps mark hydrogen gas ionised by hot, newborn stars. Blue patches trace young star clusters, and dark dust lanes cut across the core. Tidal encounters like this can compress gas and trigger bursts of star formation."
   },
   {
    "id": "esahubble:potw2544a",
@@ -3487,7 +3494,8 @@
    "page": "https://esahubble.org/images/potw2544a/",
    "image": "https://cdn.esahubble.org/archives/images/wallpaper4/potw2544a.jpg",
    "thumb": "https://cdn.esahubble.org/archives/images/thumb700x/potw2544a.jpg",
-   "caption": "The Hubble Space Telescope, circling Earth just above the air, shows an unusual spiral galaxy shaped like a giant pinwheel. Its soft glow comes from more stars than anyone could ever count."
+   "caption": "The Hubble Space Telescope, circling Earth just above the air, shows an unusual spiral galaxy shaped like a giant pinwheel. Its soft glow comes from more stars than anyone could ever count.",
+   "caption_adult": "Hubble returns to an unusual spiral galaxy whose smooth, glowing centre is wrapped in tightly wound dust lanes. Farther out, a ring-like arm studded with blue clusters of young stars and pink patches of hydrogen gas marks active star formation. The bright object at right with diffraction spikes is a foreground star in our own Milky Way."
   },
   {
    "id": "hubble:497150",
@@ -3503,7 +3511,8 @@
    "thumb": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/galaxies/spiral/Hubble_Sombrero_Large_heic2506a.jpg?w=384&h=384&fit=clip",
    "width": 0,
    "height": 0,
-   "caption": "The Hubble Space Telescope, circling Earth just above the air, shows the Sombrero Galaxy, a giant city of stars seen from the side. Its dark ring of dust makes it look like a wide-brimmed hat."
+   "caption": "The Hubble Space Telescope, circling Earth just above the air, shows the Sombrero Galaxy, a giant city of stars seen from the side. Its dark ring of dust makes it look like a wide-brimmed hat.",
+   "caption_adult": "Hubble views the Sombrero Galaxy, Messier 104, about 30 million light-years away in Virgo, seen nearly edge-on. A dark lane of dust silhouettes against the galaxy's unusually large, bright central bulge of old stars. Astronomers study it to understand how such massive bulges form and how they coexist with the thin disk and its supermassive central black hole."
   },
   {
    "id": "hubble:490059",
@@ -3519,7 +3528,8 @@
    "thumb": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/mission/hubble-fellows/STScI-01JPB7M4Q7VHGMTVSPDS4H7734.jpg?w=384&h=384&fit=clip",
    "width": 0,
    "height": 0,
-   "caption": "These are young scientists picked by NASA's Hubble Fellowship Program in 2025. They will try to answer big questions like how the universe works, how we got here, and whether we are alone."
+   "caption": "These are young scientists picked by NASA's Hubble Fellowship Program in 2025. They will try to answer big questions like how the universe works, how we got here, and whether we are alone.",
+   "caption_adult": "NASA has announced the 2025 class of the NASA Hubble Fellowship Program (NHFP), which funds early-career postdoctoral astrophysicists for up to three years of independent research at US host institutions."
   }
  ]
 }
