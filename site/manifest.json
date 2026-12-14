@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-13T21:32:26Z",
+ "updated": "2026-12-14T14:00:56Z",
  "failed_sources": [],
  "counts": {
   "hirise": 48,
-  "esa": 42,
+  "esa": 44,
   "photojournal": 45,
   "roman": 9,
   "esawebb": 12,
@@ -31,6 +31,36 @@
    "height": 1920,
    "caption": "The Mars Reconnaissance Orbiter, circling Mars, spotted lumpy cone-shaped hills on a crater floor. Its camera is so sharp it can spot things the size of a kitchen table.",
    "caption_adult": "NASA's Mars Reconnaissance Orbiter imaged part of a cone field on a crater floor in Terra Sirenum with its High Resolution Imaging Science Experiment (HiRISE) camera in September 2020. Two cones appear to spill over the southwestern rims of small craters, suggesting the cones may be the youngest features here. Confirming that overlap would help untangle the crater floor's stratigraphy."
+  },
+  {
+   "id": "esa:403108",
+   "source": "esa",
+   "mission": "BepiColombo",
+   "kind": "processed",
+   "title": "Mercury Y simulant packed for delivery",
+   "description": "This is a photo of the samples of Mercury Y prepared to be posted all over the world to the laboratories working on BepiColombo’s instruments and techniques. Each laboratory team had access to up to 1 g of simulant. Together, they applied the techniques of the instruments MIXS, MERTIS, SIMBIO-SYS, BELA and MGNS to blindly identify the composition of the sample. Sending samples by post is a normal…",
+   "date": "2026-12-13T12:00:00Z",
+   "credit": "ESA",
+   "page": "https://www.esa.int/media/mercury-y-simulant-packed-for-delivery",
+   "image": "https://media.esa.int/global/public/common/image/2026/12/403108/image-thumb__403108__fit_large/mercury-y-samples-to-post@2x.05bbe9eb.webp",
+   "thumb": "https://media.esa.int/global/public/common/image/2026/12/403108/image-thumb__403108__fit_large/mercury-y-samples-to-post.05bbe9eb.webp",
+   "caption_adult": "Padded envelopes on a desk hold portions of Mercury Y, a lab-made simulant of Mercury's surface material for the European-Japanese BepiColombo mission. They went to laboratories across Europe and the US, each team receiving up to 1 g.",
+   "caption": "These envelopes hold pretend Mercury rock made on Earth, mailed to scientists helping BepiColombo, a spacecraft at Mercury, the planet closest to the Sun. Each team had to guess what was inside."
+  },
+  {
+   "id": "esa:403107",
+   "source": "esa",
+   "mission": "BepiColombo",
+   "kind": "processed",
+   "title": "Mercury Y – the secret simulant of Mercury’s surface",
+   "description": "This Mercury Y simulant was made of a mixture of synthetic and natural materials. The detailed composition consisted of 44% plagioclase, 25% pyroxene, 20% obsidian, 10% olivine, and 1% graphite. The latter is the darkening agent expected on Mercury, observed as a black powder in the photo. The materials were mixed before posted. The sample of about 40 g was created in Germany by the Planetary…",
+   "date": "2026-12-13T12:00:00Z",
+   "credit": "ESA",
+   "page": "https://www.esa.int/media/mercury-y-the-secret-simulant-of-mercury-s-surface",
+   "image": "https://media.esa.int/global/public/common/image/2026/12/403107/image-thumb__403107__fit_large/mercury-y-sample@2x.0ddde972.webp",
+   "thumb": "https://media.esa.int/global/public/common/image/2026/12/403107/image-thumb__403107__fit_large/mercury-y-sample.0ddde972.webp",
+   "caption_adult": "Mercury Y is a laboratory simulant of Mercury's surface prepared for the BepiColombo mission. About 40 g was made in Germany from 44% plagioclase, 25% pyroxene, 20% obsidian, 10% olivine and 1% graphite. The graphite, the black powder here, stands in for the carbon thought to darken Mercury's crust. Analogues like this help scientists calibrate and interpret the spacecraft's measurements.",
+   "caption": "Scientists in Germany mixed this pretend Mercury dirt to help the BepiColombo spacecraft, which is at Mercury, the planet closest to the Sun. The black powder is pencil-lead stuff thought to make Mercury dark."
   },
   {
    "id": "hirise:2026-12-12",
