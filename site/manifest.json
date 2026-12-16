@@ -1,9 +1,9 @@
 {
  "version": 1,
- "updated": "2026-12-15T12:00:41Z",
+ "updated": "2026-12-16T17:13:19Z",
  "failed_sources": [],
  "counts": {
-  "hirise": 50,
+  "hirise": 51,
   "esahubble": 20,
   "esa": 47,
   "photojournal": 45,
@@ -13,6 +13,25 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "hirise:2026-12-16",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "Weird and Wonderful",
+   "description": "The aim of this image is to provide high-resolution data of cell-shaped formations on the surface of a debris covered glacier. We want to investigate if they are linked to an interaction between the crater ejecta and the ice.",
+   "date": "2026-12-16T19:00:00Z",
+   "taken": "2026-09-08",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_094299_1385",
+   "image": "https://static.uahirise.org/hipod/ESP_094299_1385.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_094299_1385.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "A camera on the Mars Reconnaissance Orbiter, circling Mars, spotted strange cell-shaped bumps on a glacier hidden under rocks and dust. Scientists wonder if rubble blasted out of the crater shaped the ice.",
+   "caption_adult": "NASA's Mars Reconnaissance Orbiter imaged a debris-covered glacier with its High Resolution Imaging Science Experiment (HiRISE) camera in September 2026. Beside an impact crater with a densely pitted floor, the glacier surface breaks into curious cell-shaped hollows and mounds. Scientists want to test whether these cells formed through interaction between the crater's ejecta and the underlying ice."
+  },
   {
    "id": "hirise:2026-12-15",
    "source": "hirise",
