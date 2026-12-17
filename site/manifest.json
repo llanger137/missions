@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-12-16T17:13:19Z",
+ "updated": "2026-12-17T13:00:29Z",
  "failed_sources": [],
  "counts": {
+  "esa": 48,
   "hirise": 51,
   "esahubble": 20,
-  "esa": 47,
   "photojournal": 45,
   "roman": 9,
   "esawebb": 12,
@@ -13,6 +13,21 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "esa:403187",
+   "source": "esa",
+   "mission": "Hera",
+   "kind": "processed",
+   "title": "Hera image of Didymos and Dimorphos from 17 km away",
+   "description": "The European Space Agency’s Hera mission for planetary defence has moved closer to its target asteroids, providing the most detailed view yet of Didymos and Dimorphos. The smaller 151-m diameter Dimorphos orbits about a kilometre away from the 730-m-diameter Didymos main body, while ESA’s Hera mission was about 17 km away when this monochrome Asteroid Framing Camera image was acquired on 13…",
+   "date": "2026-12-17T12:00:00Z",
+   "credit": "ESA",
+   "page": "https://www.esa.int/media/hera-image-of-didymos-and-dimorphos-from-17-km-away",
+   "image": "https://media.esa.int/global/public/common/misc/2026/12/403187/image-thumb__403187__fit_large/ds9-dec17@2x.eeb1abdb.webp",
+   "thumb": "https://media.esa.int/global/public/common/misc/2026/12/403187/image-thumb__403187__fit_large/ds9-dec17.eeb1abdb.webp",
+   "caption_adult": "ESA's Hera spacecraft, 17 km away, captures the binary asteroid Didymos and its 151-metre moonlet Dimorphos in this monochrome Asteroid Framing Camera image. The 730-metre Didymos shows a boulder-strewn, rubble-pile surface, while Dimorphos orbits about a kilometre away. Hera is surveying the aftermath of NASA's 2022 DART impact, which shifted Dimorphos's orbit, to refine planetary-defence techniques.",
+   "caption": "The Hera spacecraft, visiting a pair of asteroids, snapped Didymos and its tiny moon Dimorphos from about 17 kilometers away. The moon is about as long as one and a half soccer fields."
+  },
   {
    "id": "hirise:2026-12-16",
    "source": "hirise",
