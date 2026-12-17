@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-17T13:00:29Z",
+ "updated": "2026-12-17T19:44:50Z",
  "failed_sources": [],
  "counts": {
+  "hirise": 52,
   "esa": 48,
-  "hirise": 51,
   "esahubble": 20,
   "photojournal": 45,
   "roman": 9,
@@ -13,6 +13,25 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "hirise:2026-12-17",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "An Alluvial Fan in Shalbatana Vallis",
+   "description": "This observation features a well-preserved alluvial fan in Shalbatana Vallis with nicely exposed channel structures at its distal margins. HiRISE was requested to investigate its formation. Shalbatana Vallis formed around 3.5 billion years ago, when huge quantities of groundwater rose up to Mars’ surface.",
+   "date": "2026-12-17T19:00:00Z",
+   "taken": "2023-02-09",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_077530_1810",
+   "image": "https://static.uahirise.org/hipod/ESP_077530_1810.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_077530_1810.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The HiRISE camera, circling Mars, shows a fan of mud and rocks spread out by flowing water. Huge floods carved this valley about 3.5 billion years ago, when underground water burst out.",
+   "caption_adult": "NASA's Mars Reconnaissance Orbiter imaged this well-preserved alluvial fan in Shalbatana Vallis with its High Resolution Imaging Science Experiment (HiRISE) camera in February 2023. Raised, criss-crossing ridges near the fan's distal margins expose old channel structures, recording how water spread sediment downslope."
+  },
   {
    "id": "esa:403187",
    "source": "esa",
