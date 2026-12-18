@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-18T09:34:01Z",
+ "updated": "2026-12-18T21:58:12Z",
  "failed_sources": [],
  "counts": {
+  "hirise": 53,
   "esawebb": 12,
-  "hirise": 52,
   "esa": 48,
   "esahubble": 20,
   "photojournal": 45,
@@ -13,6 +13,25 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "hirise:2026-12-18",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "Hermosa",
+   "description": "These dark dunes are dubbed “hermosa,” which is Spanish for “beautiful,” a fitting description for them as we see them draping a steep polar scarp, providing us long baseline HiRISE coverage of this area. We also want to investigate annual and seasonal changes.",
+   "date": "2026-12-18T19:00:00Z",
+   "taken": "2023-02-09",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_077533_2650",
+   "image": "https://static.uahirise.org/hipod/ESP_077533_2650.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_077533_2650.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The HiRISE camera on a spacecraft circling Mars shows dark sand dunes draped down a steep icy cliff near the north pole. Its camera is so sharp it can spot things the size of a kitchen table.",
+   "caption_adult": "Mars Reconnaissance Orbiter's High Resolution Imaging Science Experiment (HiRISE) captured this steep polar scarp in February 2023. Dark dunes nicknamed Hermosa, Spanish for beautiful, drape the slope and shed dark streaks across finely layered, ice-rich deposits. Years of repeat HiRISE imaging here let scientists track seasonal and annual changes on the scarp."
+  },
   {
    "id": "esawebb:potm2612a",
    "source": "esawebb",
