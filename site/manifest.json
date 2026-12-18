@@ -1,18 +1,33 @@
 {
  "version": 1,
- "updated": "2026-12-17T19:44:50Z",
+ "updated": "2026-12-18T09:34:01Z",
  "failed_sources": [],
  "counts": {
+  "esawebb": 12,
   "hirise": 52,
   "esa": 48,
   "esahubble": 20,
   "photojournal": 45,
   "roman": 9,
-  "esawebb": 12,
   "webb": 16,
   "hubble": 18
  },
  "items": [
+  {
+   "id": "esawebb:potm2612a",
+   "source": "esawebb",
+   "mission": "Webb",
+   "kind": "processed",
+   "title": "Bringing hidden stars to light",
+   "description": "",
+   "date": "2026-12-18T09:00:00Z",
+   "credit": "ESA/Webb",
+   "page": "https://esawebb.org/images/potm2612a/",
+   "image": "https://cdn.esawebb.org/archives/images/wallpaper4/potm2612a.jpg",
+   "thumb": "https://cdn.esawebb.org/archives/images/thumb700x/potm2612a.jpg",
+   "caption": "The James Webb Space Telescope, far beyond the Moon, uses infrared light we can't see to peek through thick clouds of dust and gas, finding baby stars hidden inside a glowing cosmic cave.",
+   "caption_adult": "Webb's infrared vision pierces a dusty stellar nursery to reveal young stars hidden from visible-light telescopes. Compact clusters of newborn stars sit inside a cavity glowing red, ringed by sculpted walls of gas and dust. Radiation and winds from the young stars are eroding the surrounding cloud, a process that can both trigger and halt further star formation."
+  },
   {
    "id": "hirise:2026-12-17",
    "source": "hirise",
@@ -3540,21 +3555,6 @@
    "thumb": "https://cdn.esahubble.org/archives/images/thumb700x/potw2551a.jpg",
    "caption": "The Hubble Space Telescope, circling Earth just above the air, shows a big blue spiral galaxy next to a smaller golden one. Each swirl is a giant city of billions of stars.",
    "caption_adult": "Hubble pairs a sprawling barred spiral with a compact, tightly wound spiral at upper left. The large galaxy's loose, patchy arms glow blue with clusters of young, hot stars around a yellowish central bar of older stars. The title hints the two may only appear close, and a projected pairing can disguise a large gap in distance. Spiked foreground stars and distant galaxies dot the field."
-  },
-  {
-   "id": "esawebb:potm2512a",
-   "source": "esawebb",
-   "mission": "Webb",
-   "kind": "processed",
-   "title": "Dwarf stars in a glittering sky",
-   "description": "",
-   "date": "2025-12-19T09:00:00Z",
-   "credit": "ESA/Webb",
-   "page": "https://esawebb.org/images/potm2512a/",
-   "image": "https://cdn.esawebb.org/archives/images/wallpaper4/potm2512a.jpg",
-   "thumb": "https://cdn.esawebb.org/archives/images/thumb700x/potm2512a.jpg",
-   "caption": "The James Webb Space Telescope, far beyond the Moon, spots thousands of glittering stars, including many tiny dwarf stars, peeking out from glowing orange clouds of dust and gas.",
-   "caption_adult": "Webb peers into a dense young star cluster still embedded in its birth cloud, where infrared light reveals swarms of faint, low-mass dwarf stars. Orange-red ridges of dust and gas, sculpted by the cluster's radiation, frame a bluish cavity the massive stars have cleared. Studying these dwarfs helps astronomers learn how many small stars form alongside giants."
   },
   {
    "id": "hubble:1185037",
