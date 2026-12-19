@@ -1,9 +1,9 @@
 {
  "version": 1,
- "updated": "2026-12-18T21:58:12Z",
+ "updated": "2026-12-19T12:02:17Z",
  "failed_sources": [],
  "counts": {
-  "hirise": 53,
+  "hirise": 54,
   "esawebb": 12,
   "esa": 48,
   "esahubble": 20,
@@ -13,6 +13,25 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "hirise:2026-12-19",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "Sinuous Aeolis Serpens and a Crater Rim",
+   "description": "Long, amazing, Aeolis Serpens “fluvial ridge” intersects a crater rim in this observation. Was the crater buried and a stream flowed over it without any interaction (because it was buried), or does the crater post-date the stream and the erosion that formed the ridge? Either way, we have a chance to look at the interior structure of the ridge.",
+   "date": "2026-12-19T19:00:00Z",
+   "taken": "2022-04-30",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_073870_1820",
+   "image": "https://static.uahirise.org/hipod/ESP_073870_1820.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_073870_1820.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The Mars Reconnaissance Orbiter, circling Mars, spotted a long winding ridge crossing the edge of a crater. That ridge marks an old stream, so water once flowed across Mars.",
+   "caption_adult": "NASA's Mars Reconnaissance Orbiter imaged Aeolis Serpens with HiRISE (High Resolution Imaging Science Experiment) in April 2022. This sinuous fluvial ridge is likely an ancient river channel left standing after erosion stripped the surrounding terrain, and here it crosses a crater rim. Either a buried crater lay beneath the stream or a later impact cut the ridge, exposing its interior structure."
+  },
   {
    "id": "hirise:2026-12-18",
    "source": "hirise",
