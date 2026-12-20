@@ -1,9 +1,9 @@
 {
  "version": 1,
- "updated": "2026-12-19T12:02:17Z",
+ "updated": "2026-12-20T12:12:49Z",
  "failed_sources": [],
  "counts": {
-  "hirise": 54,
+  "hirise": 55,
   "esawebb": 12,
   "esa": 48,
   "esahubble": 20,
@@ -13,6 +13,25 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "hirise:2026-12-20",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "Layers in a Depression",
+   "description": "The objective of this observation is to examine layers exposed in and around an irregular depression located to the south of Antoniadi Crater. There are also narrow ridges visible in a Context Camera image that we can examine in greater detail.",
+   "date": "2026-12-20T19:00:00Z",
+   "taken": "2020-08-14",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_065867_1940",
+   "image": "https://static.uahirise.org/hipod/ESP_065867_1940.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_065867_1940.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The HiRISE camera on a spacecraft circling Mars shows layers of rock in a big dip in the ground. This camera is so sharp it can spot things the size of a kitchen table!",
+   "caption_adult": "Mars Reconnaissance Orbiter's High Resolution Imaging Science Experiment (HiRISE) captured this irregular depression south of Antoniadi Crater in August 2020. Eroded slopes expose stacked layers that record the region's depositional history. Narrow ridges first spotted by the lower-resolution Context Camera are resolved in detail."
+  },
   {
    "id": "hirise:2026-12-19",
    "source": "hirise",
