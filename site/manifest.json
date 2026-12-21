@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-12-20T12:12:49Z",
+ "updated": "2026-12-21T15:16:07Z",
  "failed_sources": [],
  "counts": {
-  "hirise": 55,
+  "hirise": 56,
+  "esa": 49,
   "esawebb": 12,
-  "esa": 48,
   "esahubble": 20,
   "photojournal": 45,
   "roman": 9,
@@ -13,6 +13,40 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "hirise:2026-12-21",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "Onward, Dunes!",
+   "description": "Driven by the relentless Martian winds, these dunes are making their way slowly across the landscape in Ganges Chasma, situated at the eastern end of the vast Valles Marineris system. One of our goals with this observation is to create a digital terrain model that allows us to measure seasonal changes with better accuracy.",
+   "date": "2026-12-21T19:00:00Z",
+   "taken": "2020-08-04",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_065739_1725",
+   "image": "https://static.uahirise.org/hipod/ESP_065739_1725.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_065739_1725.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption_adult": "NASA's Mars Reconnaissance Orbiter imaged these dark dunes with its High Resolution Imaging Science Experiment (HiRISE) camera in August 2020, in Ganges Chasma at the eastern end of Valles Marineris. Wind-driven sand creeps slowly across paler, ripple-covered bedrock. Scientists plan to build a digital terrain model from the data to measure seasonal changes more accurately.",
+   "caption": "The MRO spacecraft, circling Mars, spotted dark sand dunes inside a giant canyon. Strong Martian winds keep pushing them, so these dunes are slowly creeping across the ground."
+  },
+  {
+   "id": "esa:403257",
+   "source": "esa",
+   "mission": "Hera",
+   "kind": "processed",
+   "title": "Hera's extended mission to asteroid Benguella",
+   "description": "The European Space Agency’s Hera mission for planetary defence will go on to visit a third asteroid once its current exploration of the Didymos and Dimorphos binary system comes to an end next year. After an 11-month trip into the inner Asteroid Belt, the spacecraft will perform a flyby of the 12-km-diameter asteroid Benguella on 8 May 2028, about which almost nothing is known. This image was…",
+   "date": "2026-12-21T12:00:00Z",
+   "credit": "ESA",
+   "page": "https://www.esa.int/media/hera-s-extended-mission-to-asteroid-benguella",
+   "image": "https://media.esa.int/global/public/common/misc/2026/12/403257/image-thumb__403257__fit_large/benguella-mission-extension@2x.23c36683.webp",
+   "thumb": "https://media.esa.int/global/public/common/misc/2026/12/403257/image-thumb__403257__fit_large/benguella-mission-extension.23c36683.webp",
+   "caption": "This map shows the plan for Hera, an ESA spacecraft visiting the asteroid Didymos and its moon. In 2028 it will zoom past Benguella, a 12-kilometer space rock almost nobody knows anything about.",
+   "caption_adult": "The European Space Agency's planetary-defence probe Hera will add a third asteroid to its tour, as this mission timeline shows. After extended operations at the Didymos–Dimorphos binary until mid-September 2027, an 11-month trip into the inner Asteroid Belt brings a flyby of 12-km Benguella on 8 May 2028, a body almost nothing is known about. Hera returns to Didymos in early 2029."
+  },
   {
    "id": "hirise:2026-12-20",
    "source": "hirise",
