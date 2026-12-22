@@ -15,7 +15,7 @@ import os
 import re
 import sys
 
-MODEL = "claude-opus-5-5"
+MODEL = "claude-opus-5-6"
 MAX_PER_RUN = 200     # backlog cap; the first run captions everything
 WORKERS = 6
 MAX_CHARS = 240       # about three lines on the TV's caption bar

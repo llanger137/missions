@@ -161,7 +161,7 @@ and ESA's artist renderings are only caught by wording.
   manifest is cached on the TV so it opens instantly; pictures are decoded at
   screen size and the next two are pre-loaded. `tools/make_icons.py` draws
   the banner and icon.
-- `pipeline/captions.py`: Claude (Opus 5.5, low effort) writes a one- or
+- `pipeline/captions.py`: Claude (Opus 5.6, low effort) writes a one- or
   two-sentence caption a 9-year-old can read, from the title, description
   and the picture itself. Captions are written once per item and carried
   forward, so each run only pays for new images (a few cents a day). Needs
