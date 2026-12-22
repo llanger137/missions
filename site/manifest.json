@@ -1,9 +1,9 @@
 {
  "version": 1,
- "updated": "2026-12-21T15:16:07Z",
+ "updated": "2026-12-22T16:44:30Z",
  "failed_sources": [],
  "counts": {
-  "hirise": 56,
+  "hirise": 57,
   "esa": 49,
   "esawebb": 12,
   "esahubble": 20,
@@ -13,6 +13,25 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "hirise:2026-12-22",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "Climbing Dunes in Eastern Aonia Terra",
+   "description": "These dunes appear to climb out of this impact crater and merge with those in the plains to the north (top). The crater also has gullies that are partially covered by the dunes, along with a gorgeous array of swirling dust devil tracks. The northeast of the part of this image overlaps with another HiRISE observation.",
+   "date": "2026-12-22T19:00:00Z",
+   "taken": "2020-08-04",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_065740_1290",
+   "image": "https://static.uahirise.org/hipod/ESP_065740_1290.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_065740_1290.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The Mars Reconnaissance Orbiter, circling Mars, spotted giant sand dunes that seem to climb right out of a crater. The dark squiggles are trails left by dust devils, which are spinning, dusty whirlwinds!",
+   "caption_adult": "Dunes seem to climb out of an impact crater in eastern Aonia Terra, in Mars's southern highlands, and merge with others on the plains to the north. The High Resolution Imaging Science Experiment (HiRISE) on NASA's Mars Reconnaissance Orbiter captured the scene in August 2020. Sand partly buries gullies, while dark, looping tracks mark where dust devils stripped away bright dust."
+  },
   {
    "id": "hirise:2026-12-21",
    "source": "hirise",
