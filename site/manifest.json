@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-22T16:44:30Z",
+ "updated": "2026-12-23T13:46:03Z",
  "failed_sources": [],
  "counts": {
-  "hirise": 57,
-  "esa": 49,
+  "hirise": 58,
+  "esa": 50,
   "esawebb": 12,
   "esahubble": 20,
   "photojournal": 45,
@@ -13,6 +13,40 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "hirise:2026-12-23",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "A Song of Ice and Dunes",
+   "description": "Actually more like a series! This is part of an acquisition of a sequence of HiRISE images centered on one of the North Polar regions of Mars that showcase a continuum of dune burial processes. Features of interest are dune forms, ripples, polygonal fractures and thin ice mantles.",
+   "date": "2026-12-23T19:00:00Z",
+   "taken": "2021-06-06",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_069660_2625",
+   "image": "https://static.uahirise.org/hipod/ESP_069660_2625.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_069660_2625.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The HiRISE camera, circling Mars on the Mars Reconnaissance Orbiter, spotted sand dunes near the planet's north pole. They are slowly being buried, and some wear a thin coat of ice, like frosting on a cake!",
+   "caption_adult": "In June 2021, the High Resolution Imaging Science Experiment (HiRISE) on Mars Reconnaissance Orbiter captured north polar dunes in various stages of burial. Smooth dune forms rise from rougher ground beneath thin mantles of ice, with dark spots and fans dotting their flanks in enhanced colour. Part of a sequence, the view helps scientists trace how ice and sand interact to entomb dunes."
+  },
+  {
+   "id": "esa:403262",
+   "source": "esa",
+   "mission": "Hera",
+   "kind": "processed",
+   "title": "Low phase angle view of Didymos and Dimorphos asteroids",
+   "description": "An alternative view from the European Space Agency’s Hera mission for planetary defence of the Didymos and Dimorphos asteroids, seen here bathed in direct sunlight from just 13.8 km away. Most previous images seen so far include angled shadows that highlight surface textures and relief; this is more like looking at the full Moon from Earth.",
+   "date": "2026-12-23T12:00:00Z",
+   "credit": "ESA",
+   "page": "https://www.esa.int/media/low-phase-angle-view-of-didymos-and-dimorphos-asteroids",
+   "image": "https://media.esa.int/global/public/common/misc/2026/12/403262/image-thumb__403262__fit_large/ds9-didymos-low-phase-2026-12-14-00-25-afc1-18@2x.ed8b02a8.webp",
+   "thumb": "https://media.esa.int/global/public/common/misc/2026/12/403262/image-thumb__403262__fit_large/ds9-didymos-low-phase-2026-12-14-00-25-afc1-18.ed8b02a8.webp",
+   "caption": "The Hera spacecraft, visiting asteroids far from Earth, took this picture of Didymos and its little moon Dimorphos. Hera was only about 14 kilometers away, closer than most airplanes fly from city to city!",
+   "caption_adult": "The European Space Agency's Hera views the binary asteroid Didymos and its moonlet Dimorphos, left, from 13.8 km. At low phase angle, with the Sun almost directly behind the spacecraft, shadows shrink and brightness differences across the boulder-strewn surfaces stand out instead of relief."
+  },
   {
    "id": "hirise:2026-12-22",
    "source": "hirise",
