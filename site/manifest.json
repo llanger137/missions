@@ -1,9 +1,9 @@
 {
  "version": 1,
- "updated": "2026-12-23T13:46:03Z",
+ "updated": "2026-12-24T10:19:33Z",
  "failed_sources": [],
  "counts": {
-  "hirise": 58,
+  "hirise": 59,
   "esa": 50,
   "esawebb": 12,
   "esahubble": 20,
@@ -13,6 +13,25 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "hirise:2026-12-24",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "Dunes in Becquerel",
+   "description": "The dunes in Becquerel Crater that carve out the layered material originate upwind in this smaller crater on Becquerel’s floor. Their shape in Context Camera images indicates a more complex wind regime than the unidirectional barchans that carve out yardangs in the layered deposit to the south. Why is it different? And what is the original source of dune sand in this crater?",
+   "date": "2026-12-24T19:00:00Z",
+   "taken": "2020-08-07",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_065777_2020",
+   "image": "https://static.uahirise.org/hipod/ESP_065777_2020.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_065777_2020.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The HiRISE camera on a spacecraft circling Mars spotted these sand dunes inside a crater. Winds blowing in different ways may have shaped them, and scientists still wonder where all the sand came from!",
+   "caption_adult": "Dark dunes crowd a small crater on the floor of Mars's Becquerel Crater, captured in August 2020 by the High Resolution Imaging Science Experiment (HiRISE) on NASA's Mars Reconnaissance Orbiter. Their intersecting crests suggest more complex winds than those driving the crescent-shaped barchans downwind, which carve layered deposits into streamlined ridges called yardangs."
+  },
   {
    "id": "hirise:2026-12-23",
    "source": "hirise",
