@@ -1,9 +1,9 @@
 {
  "version": 1,
- "updated": "2026-12-24T10:19:33Z",
+ "updated": "2026-12-25T10:29:12Z",
  "failed_sources": [],
  "counts": {
-  "hirise": 59,
+  "hirise": 60,
   "esa": 50,
   "esawebb": 12,
   "esahubble": 20,
@@ -13,6 +13,25 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "hirise:2026-12-25",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "The Mottled Surface of Gale Crater Ejecta",
+   "description": "Also visible in Context Camera images, this might be an “erosional window” down into the ejecta deposit. Perhaps some of the material is superimposed on the ejecta blanket. What does the mottling tell us about the ejecta, if anything? Differing rock characteristics or maybe patches of impact melt?",
+   "date": "2026-12-25T19:00:00Z",
+   "taken": "2020-08-08",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_065785_1725",
+   "image": "https://static.uahirise.org/hipod/ESP_065785_1725.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_065785_1725.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The HiRISE camera, circling Mars on a NASA spacecraft, spotted this patchy ground made of rock blasted out when giant Gale Crater formed. Scientists are still puzzling over what made the pale, cloud-like patches!",
+   "caption_adult": "Mars Reconnaissance Orbiter's High Resolution Imaging Science Experiment (HiRISE) captured this mottled ground in August 2020, within debris blasted out by the impact that formed Gale Crater, Curiosity's exploration site. Pale patches amid darker, rippled terrain may be an erosional window into the ejecta. Scientists wonder whether they mark differing rock types or impact melt."
+  },
   {
    "id": "hirise:2026-12-24",
    "source": "hirise",
