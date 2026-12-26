@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-25T10:29:12Z",
+ "updated": "2026-12-26T09:56:08Z",
  "failed_sources": [],
  "counts": {
   "hirise": 60,
@@ -13,6 +13,25 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "hirise:2026-12-26",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "A Lonely Mound in Chryse Planitia",
+   "description": "A simple proposition: to compare and contrast this pitted mound that is similar in appearance to those in Utopia Planitia, but rarely observed here in Chryse Planitia. Chryse shows evidence of a watery past, especially since it is on the receiving end of many outflow channels from the southern highlands. The region is also home to the Viking 1 and Pathfinder landing sites.",
+   "date": "2026-12-26T19:00:00Z",
+   "taken": "2021-08-10",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_070501_2000",
+   "image": "https://static.uahirise.org/hipod/ESP_070501_2000.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_070501_2000.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The HiRISE camera, circling Mars on the Mars Reconnaissance Orbiter, spotted this lonely, pitted hill. It sits on a plain where giant floods of water once poured in!",
+   "caption_adult": "Mars Reconnaissance Orbiter's High Resolution Imaging Science Experiment (HiRISE) captured this pitted mound in Chryse Planitia in August 2021. Such mounds are familiar in Utopia Planitia but rare here, so scientists want to compare the two. Outflow channels from the southern highlands once emptied into Chryse, where Viking 1 and Pathfinder landed."
+  },
   {
    "id": "hirise:2026-12-25",
    "source": "hirise",
@@ -2434,25 +2453,6 @@
    "height": 0,
    "caption": "NASA's Perseverance rover, a car-sized robot driving on Mars, joined over 200 pictures to show this dusty valley. Billions of years ago, a river flowed here carrying fresh water.",
    "caption_adult": "Perseverance's Mastcam-Z camera stitched 217 frames into this 360-degree panorama of Neretva Vallis in Jezero Crater, taken on May 20, 2024, the mission's 1,155th sol. Today the valley is a wind-swept, dusty landscape. Billions of years ago it was a river channel carrying fresh water into the lake that once filled Jezero, making its rocks prime targets in the search for ancient life."
-  },
-  {
-   "id": "hirise:2026-10-26",
-   "source": "hirise",
-   "mission": "MRO",
-   "instrument": "HiRISE",
-   "kind": "processed",
-   "title": "Lava of Cerberus Palus",
-   "description": "When our camera is pointed straight down at the surface of Mars, we call this “nadir.” This particular terrain, featuring platy-ridged lava, loans itself for good nadir images. Cerberus Palus once contained a lake that might have been either water or lava. The large plates almost look like pack ice, and gaps between them contain impressive lava coils that are bigger than ones found on Earth.",
-   "date": "2026-10-26T19:00:00Z",
-   "taken": "2020-06-23",
-   "credit": "NASA/JPL-Caltech/University of Arizona",
-   "page": "https://uahirise.org/hipod/ESP_065191_1850",
-   "image": "https://static.uahirise.org/hipod/ESP_065191_1850.jpg",
-   "thumb": "https://static.uahirise.org/hipod/ESP_065191_1850.jpg",
-   "width": 2560,
-   "height": 1920,
-   "caption": "The Mars Reconnaissance Orbiter, circling Mars, looks straight down at old lava that cracked into big plates like floating ice, with lava swirls bigger than any found on Earth.",
-   "caption_adult": "NASA's Mars Reconnaissance Orbiter imaged Cerberus Palus with its High Resolution Imaging Science Experiment (HiRISE) camera in June 2020, looking straight down. Platy-ridged lava covers the scene, its large plates resembling pack ice. Cerberus Palus once held a lake that may have been water or lava, and gaps between the plates contain lava coils larger than any found on Earth."
   },
   {
    "id": "esawebb:potm2610a",
