@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28T11:26:59Z",
+ "updated": "2026-12-29T07:03:52Z",
  "failed_sources": [],
  "counts": {
   "hirise": 60,
@@ -13,6 +13,25 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "hirise:2026-12-29",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "A Streamlined Feature in Marte Vallis",
+   "description": "This observation site includes both fluvial features and possible volcanic features.A high resolution image can contribute towards a better understanding of the fluvial and volcanic histories of this region. Marte Vallis is a valley that has been identified as an outflow channel, possible created by a catastrophic release of water from aquifers beneath the Martian surface.",
+   "date": "2026-12-29T19:00:00Z",
+   "taken": "2020-06-24",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_065203_1910",
+   "image": "https://static.uahirise.org/hipod/ESP_065203_1910.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_065203_1910.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The Mars Reconnaissance Orbiter, circling Mars, spotted this smooth, pointy shape in a valley with rough ground all around. A giant flood that burst from under the ground may have carved the valley!",
+   "caption_adult": "Mars Reconnaissance Orbiter's HiRISE camera captured this streamlined landform in Marte Vallis in June 2020. The smooth, tapering surface stands out against rough, platy terrain that may be volcanic. Marte Vallis is an outflow channel, possibly carved by a catastrophic release of water from underground aquifers, and high-resolution views like this help untangle the region's histories of flooding and volcanism."
+  },
   {
    "id": "hirise:2026-12-28",
    "source": "hirise",
@@ -2385,25 +2404,6 @@
    "height": 1920,
    "caption": "The HiRISE camera on a spacecraft circling Mars shows a very old rocky hill full of surprising colors. The orange rocks may have been changed by water long ago.",
    "caption_adult": "NASA's Mars Reconnaissance Orbiter used its High Resolution Imaging Science Experiment (HiRISE) to view an ancient rocky hill in the Martian southern highlands. In this enhanced-colour view, the bluish and greenish outcrops are probably unaltered rock rich in pyroxene and olivine. The warmer tones may mark minerals altered by water, and dark wind-blown sand fills the hollows."
-  },
-  {
-   "id": "hirise:2026-10-29",
-   "source": "hirise",
-   "mission": "MRO",
-   "instrument": "HiRISE",
-   "kind": "processed",
-   "title": "Ancient Layers Exposed by a Crater within a Crater",
-   "description": "Terra Sirenum is a heavily cratered region of Mars’ ancient Southern Highlands. A blanket of dust, possibly cemented by ice, covers much of the ancient bedrock in these Martian middle latitudes, but impacts can expose buried materials in the resulting steep crater walls. Here, a roughly 2-kilometer diameter crater reveals light-toned layered material on the floor of a much larger, infilled…",
-   "date": "2026-10-29T19:00:00Z",
-   "taken": "2026-04-25",
-   "credit": "NASA/JPL-Caltech/University of Arizona",
-   "page": "https://uahirise.org/hipod/ESP_092552_1420",
-   "image": "https://static.uahirise.org/hipod/ESP_092552_1420.jpg",
-   "thumb": "https://static.uahirise.org/hipod/ESP_092552_1420.jpg",
-   "width": 2560,
-   "height": 1920,
-   "caption": "The Mars Reconnaissance Orbiter, circling Mars, spotted a small crater inside a bigger one. The crash dug through a dusty blanket to show bright layers of ancient rock hidden underneath.",
-   "caption_adult": "The Mars Reconnaissance Orbiter's High Resolution Imaging Science Experiment (HiRISE) photographed Terra Sirenum, in Mars' ancient cratered Southern Highlands, in April 2026. A roughly 2-kilometre crater punched into the infilled floor of a much larger one, exposing light-toned layered rock normally buried under dust, possibly ice-cemented."
   },
   {
    "id": "hubble:1505686",
