@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29T07:03:52Z",
+ "updated": "2026-12-30T16:59:52Z",
  "failed_sources": [],
  "counts": {
   "hirise": 60,
@@ -13,6 +13,25 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "hirise:2026-12-30",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "Beautiful Dunes in Meridiani Planum",
+   "description": "This observation features some really nice and well-spaced barchan and dome dunes within a Meridiani Planum impact crater. We also imaged these dunes twice before, and noted changes in the second picture, so this observation can give us more to look at. Barchan dunes face the wind, appearing curved and are produced by wind action predominantly from one direction.",
+   "date": "2026-12-30T19:00:00Z",
+   "taken": "2021-09-19",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_071014_1840",
+   "image": "https://static.uahirise.org/hipod/ESP_071014_1840.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_071014_1840.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The HiRISE camera on a spacecraft circling Mars spotted these dark sand dunes inside a crater. Wind sculpts them into curvy shapes, and earlier pictures showed that this spot is still changing!",
+   "caption_adult": "Mars Reconnaissance Orbiter's High Resolution Imaging Science Experiment (HiRISE) captured these dark barchan and dome dunes inside a Meridiani Planum impact crater in September 2021. Barchans form where wind blows mainly from one direction, piling sand into crescents with steep slip faces downwind. Enhanced colour sets the sand, blue here, against paler bedrock."
+  },
   {
    "id": "hirise:2026-12-29",
    "source": "hirise",
@@ -2385,25 +2404,6 @@
    "height": 1920,
    "caption": "The Mars Reconnaissance Orbiter, circling Mars, spotted ground cracked into giant shapes like a turtle shell. Ice under the surface shrinking and swelling may have pushed the ground into these patterns.",
    "caption_adult": "Mars Reconnaissance Orbiter's High Resolution Imaging Science Experiment (HiRISE) captured these polygons in Elysium Planitia, east of the volcano Apollinaris Patera, in June 2020. Such networks usually form as subsurface ice repeatedly expands and contracts, cracking the ground. These are unusually well preserved, with nested, ridged troughs, letting scientists study their textures in fine detail."
-  },
-  {
-   "id": "hirise:2026-10-30",
-   "source": "hirise",
-   "mission": "MRO",
-   "instrument": "HiRISE",
-   "kind": "processed",
-   "title": "Ancient Bedrock in the Southern Highlands",
-   "description": "This image of an ancient rocky hill in the Southern Highlands proved to be surprisingly colorful due to diverse rock compositions. In this color cutout , the bluish and greenish rocks are probably unaltered rocks rich in pyroxenes and olivine, whereas the warmer tones may be from minerals altered by water.",
-   "date": "2026-10-30T19:00:00Z",
-   "taken": "2026-08-03",
-   "credit": "NASA/JPL-Caltech/University of Arizona",
-   "page": "https://uahirise.org/hipod/ESP_093841_1480",
-   "image": "https://static.uahirise.org/hipod/ESP_093841_1480.jpg",
-   "thumb": "https://static.uahirise.org/hipod/ESP_093841_1480.jpg",
-   "width": 2560,
-   "height": 1920,
-   "caption": "The HiRISE camera on a spacecraft circling Mars shows a very old rocky hill full of surprising colors. The orange rocks may have been changed by water long ago.",
-   "caption_adult": "NASA's Mars Reconnaissance Orbiter used its High Resolution Imaging Science Experiment (HiRISE) to view an ancient rocky hill in the Martian southern highlands. In this enhanced-colour view, the bluish and greenish outcrops are probably unaltered rock rich in pyroxene and olivine. The warmer tones may mark minerals altered by water, and dark wind-blown sand fills the hollows."
   },
   {
    "id": "hubble:1505686",
