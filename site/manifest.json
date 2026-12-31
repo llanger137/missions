@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-30T16:59:52Z",
+ "updated": "2026-12-31T17:10:54Z",
  "failed_sources": [],
  "counts": {
   "hirise": 60,
-  "esa": 50,
+  "esa": 51,
   "esawebb": 12,
   "esahubble": 20,
   "photojournal": 45,
@@ -13,6 +13,40 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "hirise:2026-12-31",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "The Complexities of Rock",
+   "description": "This stunning image gives us a glimpse of rock structures in Aram Chaos. Our goal is to study the complex superposition relationships among the fractured blocks. A digital terrain model can help us to understanding the orientation of the bedding as well. Aram Chaos is at the eastern end of Valles Marineris and is a circular depression created by various geological processes.",
+   "date": "2026-12-31T19:00:00Z",
+   "taken": "2020-09-27",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_066424_1820",
+   "image": "https://static.uahirise.org/hipod/ESP_066424_1820.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_066424_1820.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The Mars Reconnaissance Orbiter, circling Mars, spotted these broken, jumbled blocks of rock in a giant round dip called Aram Chaos. Its camera is so sharp it can see things the size of a kitchen table!",
+   "caption_adult": "Mars Reconnaissance Orbiter's HiRISE camera captured these fractured, layered blocks in Aram Chaos, a circular depression at the eastern end of Valles Marineris, in September 2020. Dark sand, blue in enhanced colour, fills hollows and forms ripples between pale, wind-sculpted outcrops."
+  },
+  {
+   "id": "esa:403315",
+   "source": "esa",
+   "mission": "Hera",
+   "kind": "processed",
+   "title": "Didymos and Dimorphos asteroids sunlit from below",
+   "description": "This image from Hera mission for planetary defence flips the standard view of its target Didymos and Dimorphos asteroids: underlighting from the Sun exaggerates every bump and wrinkle – like someone shining a flashlight up from under their face. This monochrome picture from Hera’s Asteroid Framing Camera was taken on the morning of 16 December 2026, from a distance of 24.9 km away.",
+   "date": "2026-12-31T12:00:00Z",
+   "credit": "ESA",
+   "page": "https://www.esa.int/media/didymos-and-dimorphos-asteroids-sunlit-from-below",
+   "image": "https://media.esa.int/global/public/common/misc/2026/12/403315/image-thumb__403315__fit_large/shadow-cast@2x.e1215d41.webp",
+   "thumb": "https://media.esa.int/global/public/common/misc/2026/12/403315/image-thumb__403315__fit_large/shadow-cast.e1215d41.webp",
+   "caption": "The Hera spacecraft, visiting two asteroids far from Earth, snapped big Didymos and its little moon Dimorphos. Sunlight from below makes every bump stand out, like a flashlight held under your chin!",
+   "caption_adult": "From 24.9 km on 16 December 2026, the Asteroid Framing Camera on ESA's Hera captured near-Earth asteroid Didymos and, below it, its moonlet Dimorphos. Low-angle sunlight throws boulders, ridges and hollows into sharp relief in this monochrome view. Hera is studying the aftermath of NASA's 2022 DART impact, which shortened Dimorphos's orbit, to turn that experiment into a dependable planetary defence technique."
+  },
   {
    "id": "hirise:2026-12-30",
    "source": "hirise",
@@ -2385,25 +2419,6 @@
    "height": 1920,
    "caption": "The Mars Reconnaissance Orbiter, circling Mars, spotted swirly patterns where the ground flowed after a space rock made a nearby crater. Its camera can see things as small as a kitchen table.",
    "caption_adult": "NASA's Mars Reconnaissance Orbiter imaged this scene with its HiRISE (High Resolution Imaging Science Experiment) camera in June 2021. Flow features streak the ground near a well-preserved impact crater to the south in Margaritifer Terra, a region of chaotic terrain and outflow channels near the equator. Scientists are tracking how these impact-related flow patterns change with distance from the crater."
-  },
-  {
-   "id": "hirise:2026-10-31",
-   "source": "hirise",
-   "mission": "MRO",
-   "instrument": "HiRISE",
-   "kind": "processed",
-   "title": "Well-Preserved Polygons",
-   "description": "Polygons are interesting features on Mars, though sometimes only visible in high resolution images like those taken by HiRISE. They often form due to the contraction and expansion of ice under the surface. These polygons, in Elysium Planitia and to the east of Apollinaris Patera, are unusually well-preserved, so we can take a more detailed look at their textures with this observation.",
-   "date": "2026-10-31T19:00:00Z",
-   "taken": "2020-06-29",
-   "credit": "NASA/JPL-Caltech/University of Arizona",
-   "page": "https://uahirise.org/hipod/ESP_065269_1695",
-   "image": "https://static.uahirise.org/hipod/ESP_065269_1695.jpg",
-   "thumb": "https://static.uahirise.org/hipod/ESP_065269_1695.jpg",
-   "width": 2560,
-   "height": 1920,
-   "caption": "The Mars Reconnaissance Orbiter, circling Mars, spotted ground cracked into giant shapes like a turtle shell. Ice under the surface shrinking and swelling may have pushed the ground into these patterns.",
-   "caption_adult": "Mars Reconnaissance Orbiter's High Resolution Imaging Science Experiment (HiRISE) captured these polygons in Elysium Planitia, east of the volcano Apollinaris Patera, in June 2020. Such networks usually form as subsurface ice repeatedly expands and contracts, cracking the ground. These are unusually well preserved, with nested, ridged troughs, letting scientists study their textures in fine detail."
   },
   {
    "id": "hubble:1505686",
