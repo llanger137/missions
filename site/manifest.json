@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31T17:10:54Z",
+ "updated": "2027-01-01T17:23:19Z",
  "failed_sources": [],
  "counts": {
   "hirise": 60,
@@ -13,6 +13,25 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "hirise:2027-01-01",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "The Amazing Spider-Land",
+   "description": "This observation features an amazing variety of surface terrain and araneiform structures that we dub “spiders.” These typically form due to sublimation, where a solid transforms directly into a gas, in this case, carbon dioxide ice. When this occurs, it disturbs the surface and exposes the darker material underneath. Other formations can take on the shape of small, radial channels that look more…",
+   "date": "2027-01-01T19:00:00Z",
+   "taken": "2020-06-26",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_065230_0995",
+   "image": "https://static.uahirise.org/hipod/ESP_065230_0995.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_065230_0995.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The Mars Reconnaissance Orbiter, circling Mars, spotted these spider-shaped cracks in the ground. No real spiders here: they form when frozen carbon dioxide turns straight into gas, skipping the melting part!",
+   "caption_adult": "Branching channels called araneiforms, or \"spiders\", cut between parallel ridges on Mars, seen by the High Resolution Imaging Science Experiment (HiRISE) on Mars Reconnaissance Orbiter in June 2020. They typically form as carbon dioxide ice sublimates, turning straight to gas that disturbs the surface and exposes darker material beneath."
+  },
   {
    "id": "hirise:2026-12-31",
    "source": "hirise",
@@ -2400,25 +2419,6 @@
    "height": 0,
    "caption": "The Hubble Space Telescope, circling Earth just above the air, shows a small galaxy full of new stars. Scientists found galaxies like this lose most of the oxygen their stars make.",
    "caption_adult": "Hubble views NGC 4449, a dwarf irregular starburst galaxy about 12 million light-years away in Canes Venatici. It is a target of the Galaxies Losing Oxygen via Winds (GLOW) study, which found that dwarf galaxies keep only a small fraction of the oxygen their stars forge. Supernova-driven winds can push enriched gas beyond their weak gravity, shaping how small galaxies evolve."
-  },
-  {
-   "id": "hirise:2026-11-01",
-   "source": "hirise",
-   "mission": "MRO",
-   "instrument": "HiRISE",
-   "kind": "processed",
-   "title": "Impact-Related Flows in Margaritifer Terra",
-   "description": "Our rationale for acquiring this image it to observe how the surface flow patterns in the area vary with distance from the crater. This is one of several flow feature observations suggested in the vicinity of the well-preserved crater to the south. Margaritifer Terra is centered just south of the Martian equator and with chaotic terrain, outflow channels and alluvial plains.",
-   "date": "2026-11-01T19:00:00Z",
-   "taken": "2021-06-04",
-   "credit": "NASA/JPL-Caltech/University of Arizona",
-   "page": "https://uahirise.org/hipod/ESP_069643_1605",
-   "image": "https://static.uahirise.org/hipod/ESP_069643_1605.jpg",
-   "thumb": "https://static.uahirise.org/hipod/ESP_069643_1605.jpg",
-   "width": 2560,
-   "height": 1920,
-   "caption": "The Mars Reconnaissance Orbiter, circling Mars, spotted swirly patterns where the ground flowed after a space rock made a nearby crater. Its camera can see things as small as a kitchen table.",
-   "caption_adult": "NASA's Mars Reconnaissance Orbiter imaged this scene with its HiRISE (High Resolution Imaging Science Experiment) camera in June 2021. Flow features streak the ground near a well-preserved impact crater to the south in Margaritifer Terra, a region of chaotic terrain and outflow channels near the equator. Scientists are tracking how these impact-related flow patterns change with distance from the crater."
   },
   {
    "id": "hubble:1505686",
