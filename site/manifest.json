@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01T17:23:19Z",
+ "updated": "2027-01-02T13:41:30Z",
  "failed_sources": [],
  "counts": {
   "hirise": 60,
@@ -13,6 +13,25 @@
   "hubble": 18
  },
  "items": [
+  {
+   "id": "hirise:2027-01-02",
+   "source": "hirise",
+   "mission": "MRO",
+   "instrument": "HiRISE",
+   "kind": "processed",
+   "title": "Dunes in Capen",
+   "description": "This observation gives us a nice view of dunes on the floor of Capen Crater, located in Terra Sabea. However, our primary interest is with the dark-toned layered material the dunes are mostly covering up. Capen is a 70-kilometer impact crater named for astronomer Charles Capen, an apprentice to Clyde Tombaugh, the discoverer of Pluto.",
+   "date": "2027-01-02T19:00:00Z",
+   "taken": "2010-06-13",
+   "credit": "NASA/JPL-Caltech/University of Arizona",
+   "page": "https://uahirise.org/hipod/ESP_018186_1865",
+   "image": "https://static.uahirise.org/hipod/ESP_018186_1865.jpg",
+   "thumb": "https://static.uahirise.org/hipod/ESP_018186_1865.jpg",
+   "width": 2560,
+   "height": 1920,
+   "caption": "The HiRISE camera, circling Mars on a spacecraft, spotted these dark sand dunes that look like giant drips of paint. They sit inside a crater so wide, a car on the highway would need about 40 minutes to cross it.",
+   "caption_adult": "Dark dunes stream across the floor of Capen, a 70-kilometre impact crater in Mars's Terra Sabaea, in this June 2010 view from Mars Reconnaissance Orbiter's High Resolution Imaging Science Experiment (HiRISE). Crescent-shaped barchans merge into long ridges, while smaller, brighter ripples gather around rocky knobs. The main scientific target is the dark-toned layered material that the sand mostly hides."
+  },
   {
    "id": "hirise:2027-01-01",
    "source": "hirise",
@@ -2383,25 +2402,6 @@
    "height": 1920,
    "caption": "The Mars Reconnaissance Orbiter, circling Mars, spotted strange round dips on the edge of a big crater. Scientists don't know what made them yet, maybe a space rock crash or hidden ice!",
    "caption_adult": "NASA's Mars Reconnaissance Orbiter imaged these irregular circular depressions on the outer rim of Naar Crater with its High Resolution Imaging Science Experiment (HiRISE) camera in July 2020. The rounded, nested hollows are a newly identified landform of unknown origin. Scientists want to know whether impact cratering or ground ice formed them."
-  },
-  {
-   "id": "hirise:2026-11-02",
-   "source": "hirise",
-   "mission": "MRO",
-   "instrument": "HiRISE",
-   "kind": "processed",
-   "title": "A Lava Flow near the Elysium Rise",
-   "description": "This image is of the perimeter of a lava flow found on the western slope of the Elysium volcanic region. Elysium Mons is the largest of the three volcanoes centered on this region, towering some 16 kilometers (52,500 feet) above the surrounding plains. Two smaller volcanoes, Albor Tholus to the south and Hecates Tholus to the north, also lie within this vast region ( see map ). The lava flow in…",
-   "date": "2026-11-02T19:00:00Z",
-   "taken": "2026-06-20",
-   "credit": "NASA/JPL-Caltech/University of Arizona",
-   "page": "https://uahirise.org/hipod/ESP_093280_2095",
-   "image": "https://static.uahirise.org/hipod/ESP_093280_2095.jpg",
-   "thumb": "https://static.uahirise.org/hipod/ESP_093280_2095.jpg",
-   "width": 2560,
-   "height": 1920,
-   "caption": "The HiRISE camera on a spacecraft circling Mars shows the edge of an old lava flow near Elysium Mons, a volcano almost twice as tall as Mount Everest.",
-   "caption_adult": "NASA's Mars Reconnaissance Orbiter used its HiRISE (High Resolution Imaging Science Experiment) camera in June 2026 to image the edge of a lava flow on the western slope of the Elysium volcanic rise. The region's largest volcano, Elysium Mons, stands about 16 kilometres above the surrounding plains."
   },
   {
    "id": "hubble:1506765",
